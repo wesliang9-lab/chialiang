@@ -1,0 +1,1165 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chia Liang — AI Film Director, Writer & Music Producer | Taipei</title>
+
+  <!-- Primary SEO Meta Tags -->
+  <meta name="description" content="Chia Liang is a Taipei-based writer, director, editor, and music producer crafting streaming series, commercials, and social videos with state-of-the-art AI — including Barkley the Cat, BMW, Pollo.ai, Seasalt.ai, and Heineken." />
+  <meta name="keywords" content="Chia Liang, AI Film Director, AI Commercial, AI Music Producer, Writer, Director, Taipei, Barkley the Cat, Pollo.ai, Vidu, Spec Commercial" />
+  <meta name="author" content="Chia Liang" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social Sharing Previews (LinkedIn, Line, Facebook) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Chia Liang — AI Film Director, Writer & Music Producer" />
+  <meta property="og:description" content="I write and produce streaming series, social videos, commercials, and music with state-of-the-art AI." />
+  <meta property="og:image" content="IMG_3262.jpg" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Chia Liang — AI Film Director, Writer & Music Producer" />
+  <meta name="twitter:description" content="I write and produce streaming series, social videos, commercials, and music with state-of-the-art AI." />
+  <meta name="twitter:image" content="IMG_3262.jpg" />
+
+  <!-- Schema.org JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Chia Liang",
+    "jobTitle": "Writer, Director, Editor & AI Music Producer",
+    "description": "Taipei-based writer, director, editor, and music producer crafting streaming series, commercials, and social videos with state-of-the-art AI.",
+    "email": "mailto:wes.liang9@gmail.com",
+    "image": "IMG_3262.jpg",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Taipei",
+      "addressCountry": "TW"
+    },
+    "knowsAbout": [
+      "AI Filmmaking",
+      "Commercial Directing",
+      "Screenwriting",
+      "AI Music Production",
+      "Art Direction"
+    ],
+    "affiliation": [
+      {
+        "@type": "Organization",
+        "name": "Pollo.ai"
+      },
+      {
+        "@type": "Organization",
+        "name": "Vidu"
+      }
+    ]
+  }
+  </script>
+
+  <!-- Google Fonts: Hand-drawn Caveat, Typewriter Special Elite, Courier Prime & 8-bit Press Start 2P -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Press+Start+2P&family=Special+Elite&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      --bg-paper: #F5F0E6;
+      --ink-black: #1E1C1A;
+      --ink-muted: #5A544E;
+      --accent-rust: #9E3B16;
+      --line-color: #D6CFC2;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      /* 90 年代經典 1-bit 粗像素箭頭游標 */
+      cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 12 12' shape-rendering='crispEdges'%3E%3Cpath d='M0,0 h1 v1 h1 v1 h1 v1 h1 v1 h1 v1 h1 v1 h1 v1 h1 v1 h-3 v1 h1 v2 h-2 v-2 h-1 v-1 h-1 v1 h-1 v1 h-1 z' fill='%23000000'/%3E%3Cpath d='M1,2 h1 v1 h1 v1 h1 v1 h1 v1 h1 v1 h1 v1 h-3 v2 h1 v1 h-1 v-2 h-1 v-1 h-1 v1 h-1 z' fill='%23FFFFFF'/%3E%3C/svg%3E") 0 0, auto;
+    }
+
+    body {
+      background-color: var(--bg-paper);
+      color: var(--ink-black);
+      font-family: 'Courier Prime', monospace;
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* 90 年代經典 1-bit 粗像素小手指游標 */
+    a, button, .play-btn, .copy-email-btn, [role="button"] {
+      cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='26' viewBox='0 0 12 13' shape-rendering='crispEdges'%3E%3Cpath d='M4,0 h2 v4 h4 v1 h1 v5 h-1 v2 h-1 v1 h-5 v-1 h-1 v-2 h-1 v-2 h-1 v-2 h2 v1 h1 z' fill='%23000000'/%3E%3Cpath d='M5,1 h1 v4 h1 v-1 h1 v1 h1 v-1 h1 v5 h-1 v2 h-1 v1 h-4 v-1 h-1 v-2 h-1 v-2 h1 v1 h1 z' fill='%23FFFFFF'/%3E%3C/svg%3E") 8 0, pointer;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    /* --- 頂部導覽列 --- */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 0 32px;
+    }
+
+    .brand {
+      font-family: 'Caveat', cursive;
+      font-size: 2.5rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+
+    nav {
+      display: flex;
+      gap: 28px;
+    }
+
+    nav a {
+      font-family: 'Caveat', cursive;
+      font-size: 1.45rem;
+      font-style: italic;
+      position: relative;
+      padding-bottom: 5px;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--accent-rust);
+    }
+
+    .scribble-nav {
+      position: absolute;
+      left: -3px;
+      bottom: -2px;
+      width: calc(100% + 6px);
+      height: 10px;
+      pointer-events: none;
+      overflow: visible;
+    }
+
+    /* --- Hero 主視覺區 --- */
+    .hero {
+      padding: 18px 0 42px;
+    }
+
+    .hero-text {
+      font-family: 'Special Elite', monospace;
+      font-size: clamp(1.6rem, 3.6vw, 2.45rem);
+      line-height: 1.5;
+      max-width: 820px;
+    }
+
+    .highlight-wrap {
+      position: relative;
+      display: inline-block;
+      color: var(--accent-rust);
+      padding: 0 6px;
+    }
+
+    .highlight-oval {
+      position: absolute;
+      top: -12px;
+      left: -10px;
+      width: calc(100% + 20px);
+      height: calc(100% + 24px);
+      pointer-events: none;
+    }
+
+    /* --- 8 格定格機械舞（Popping & Locking）老電腦機器人與漂浮音符 --- */
+    .crt-bot {
+      display: inline-block;
+      vertical-align: middle;
+      margin-left: 10px;
+      margin-top: -22px;
+      transform-origin: bottom center;
+      animation: robotBounce 2.4s steps(1, end) infinite;
+    }
+
+    .bot-head {
+      transform-origin: 36px 40px;
+      animation: robotHeadPop 2.4s steps(1, end) infinite;
+    }
+
+    .bot-arm-l {
+      transform-origin: 20px 45px;
+      animation: robotArmLPop 2.4s steps(1, end) infinite;
+    }
+
+    .bot-arm-r {
+      transform-origin: 52px 45px;
+      animation: robotArmRPop 2.4s steps(1, end) infinite;
+    }
+
+    .bot-leg-l {
+      transform-origin: 29px 56px;
+      animation: robotLegLPop 2.4s steps(1, end) infinite;
+    }
+
+    .bot-leg-r {
+      transform-origin: 43px 56px;
+      animation: robotLegRPop 2.4s steps(1, end) infinite;
+    }
+
+    .bot-led-1 { animation: ledBlink1 1.2s steps(1, end) infinite; }
+    .bot-led-2 { animation: ledBlink2 1.2s steps(1, end) infinite; }
+
+    /* 音符跳動定格動畫 */
+    .note-left {
+      animation: noteDanceLeft 1.2s steps(1, end) infinite;
+    }
+
+    .note-right {
+      animation: noteDanceRight 1.2s steps(1, end) infinite;
+    }
+
+    @keyframes noteDanceLeft {
+      0%   { transform: translate(0px, 0px); opacity: 1; }
+      25%  { transform: translate(-2px, -4px); opacity: 1; }
+      50%  { transform: translate(-3px, -7px); opacity: 0.35; }
+      75%  { transform: translate(-1px, -2px); opacity: 1; }
+    }
+
+    @keyframes noteDanceRight {
+      0%   { transform: translate(2px, -5px); opacity: 0.4; }
+      25%  { transform: translate(0px, 0px); opacity: 1; }
+      50%  { transform: translate(2px, -4px); opacity: 1; }
+      75%  { transform: translate(4px, -8px); opacity: 1; }
+    }
+
+    @keyframes robotBounce {
+      0%     { transform: translate(0px, 0px); }
+      12.5%  { transform: translate(-3px, -4px); }
+      25%    { transform: translate(-3px, 0px); }
+      37.5%  { transform: translate(0px, -3px); }
+      50%    { transform: translate(0px, 0px); }
+      62.5%  { transform: translate(3px, -4px); }
+      75%    { transform: translate(3px, 0px); }
+      87.5%  { transform: translate(0px, -3px); }
+    }
+
+    @keyframes robotHeadPop {
+      0%     { transform: rotate(0deg) translateX(0px); }
+      12.5%  { transform: rotate(-12deg) translateX(-2px); }
+      25%    { transform: rotate(-12deg) translateY(2px); }
+      37.5%  { transform: rotate(0deg) translateY(-2px); }
+      50%    { transform: rotate(0deg) translateX(0px); }
+      62.5%  { transform: rotate(12deg) translateX(2px); }
+      75%    { transform: rotate(12deg) translateY(2px); }
+      87.5%  { transform: rotate(0deg) translateY(-2px); }
+    }
+
+    @keyframes robotArmLPop {
+      0%     { transform: rotate(0deg); }
+      12.5%  { transform: rotate(-75deg); }
+      25%    { transform: rotate(-35deg); }
+      37.5%  { transform: rotate(25deg); }
+      50%    { transform: rotate(0deg); }
+      62.5%  { transform: rotate(35deg); }
+      75%    { transform: rotate(-55deg); }
+      87.5%  { transform: rotate(-85deg); }
+    }
+
+    @keyframes robotArmRPop {
+      0%     { transform: rotate(0deg); }
+      12.5%  { transform: rotate(-35deg); }
+      25%    { transform: rotate(55deg); }
+      37.5%  { transform: rotate(85deg); }
+      50%    { transform: rotate(0deg); }
+      62.5%  { transform: rotate(75deg); }
+      75%    { transform: rotate(35deg); }
+      87.5%  { transform: rotate(-25deg); }
+    }
+
+    @keyframes robotLegLPop {
+      0%, 25%, 50%, 62.5%, 75%, 87.5% { transform: translateY(0px) rotate(0deg); }
+      12.5% { transform: translateY(-5px) rotate(10deg); }
+      37.5% { transform: translateY(-3px) rotate(-6deg); }
+    }
+
+    @keyframes robotLegRPop {
+      0%, 12.5%, 25%, 37.5%, 50%, 75% { transform: translateY(0px) rotate(0deg); }
+      62.5% { transform: translateY(-5px) rotate(-10deg); }
+      87.5% { transform: translateY(-3px) rotate(6deg); }
+    }
+
+    @keyframes ledBlink1 {
+      0%, 50% { fill: #7BF29C; }
+      25%, 75% { fill: #E85D2A; }
+    }
+
+    @keyframes ledBlink2 {
+      0%, 50% { fill: #E85D2A; }
+      25%, 75% { fill: #F2C94C; }
+    }
+
+    .hero-cta {
+      display: inline-block;
+      margin-top: 28px;
+      font-family: 'Caveat', cursive;
+      font-size: 1.55rem;
+      font-weight: 700;
+      font-style: italic;
+      color: var(--accent-rust);
+      transition: transform 0.2s;
+    }
+
+    .hero-cta:hover {
+      transform: translateY(3px);
+    }
+
+    /* --- 復古雙線 8-bit 像素跑馬燈 --- */
+    .marquee-bar {
+      border-top: 3px double var(--line-color);
+      border-bottom: 3px double var(--line-color);
+      padding: 12px 0;
+      margin: 8px 0 56px;
+      overflow: hidden;
+      white-space: nowrap;
+      font-family: 'Press Start 2P', monospace;
+      font-size: 0.64rem;
+      letter-spacing: 2px;
+      color: var(--ink-muted);
+    }
+
+    .marquee-track {
+      display: inline-block;
+      animation: marqueeScroll 32s linear infinite;
+    }
+
+    .marquee-bar:hover .marquee-track {
+      animation-play-state: paused;
+    }
+
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* --- 區塊標題與簡陋手繪塗鴉底線 --- */
+    .section-title {
+      display: inline-block;
+      font-family: 'Caveat', cursive;
+      font-size: 2rem;
+      font-weight: 700;
+      font-style: italic;
+      position: relative;
+      margin-bottom: 24px;
+      padding-bottom: 5px;
+    }
+
+    .scribble-heading {
+      position: absolute;
+      left: -6px;
+      bottom: -4px;
+      width: calc(100% + 14px);
+      height: 14px;
+      pointer-events: none;
+      overflow: visible;
+    }
+
+    /* --- Work 作品列表（無 01~05 編號、無底部平台外連指標） --- */
+    .work-list {
+      border-top: 1px solid var(--line-color);
+    }
+
+    .work-item {
+      padding: 32px 0;
+      border-bottom: 1px solid var(--line-color);
+    }
+
+    .work-content {
+      width: 100%;
+    }
+
+    .work-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 14px;
+      margin-bottom: 6px;
+    }
+
+    .work-name {
+      font-family: 'Caveat', cursive;
+      font-size: 2.6rem;
+      font-weight: 700;
+      line-height: 1.1;
+    }
+
+    .work-badge {
+      font-family: 'Caveat', cursive;
+      font-size: 1.45rem;
+      font-weight: 700;
+      font-style: italic;
+      color: var(--accent-rust);
+    }
+
+    .play-btn {
+      background: none;
+      border: none;
+      font-family: 'Caveat', cursive;
+      font-size: 1.35rem;
+      font-weight: 700;
+      font-style: italic;
+      color: var(--accent-rust);
+      padding: 2px 6px;
+      transition: transform 0.15s;
+    }
+
+    .play-btn:hover {
+      transform: translateX(-4px);
+      text-decoration: underline;
+    }
+
+    .work-desc {
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+    }
+
+    /* 頁內影片展開容器 */
+    .inline-player-wrap {
+      display: none;
+      margin-top: 18px;
+      max-width: 720px;
+      background: #141312;
+      border: 2px solid var(--ink-black);
+      box-shadow: 6px 6px 0px rgba(30, 28, 26, 0.12);
+    }
+
+    .inline-player-wrap.open {
+      display: block;
+      animation: fadeSlideDown 0.25s ease-out;
+    }
+
+    @keyframes fadeSlideDown {
+      from { opacity: 0; transform: translateY(-6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .player-ratio {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      background: #000;
+    }
+
+    .player-ratio.linkedin-mode {
+      padding-bottom: 68%;
+      min-height: 420px;
+      background: #fff;
+    }
+
+    .player-ratio iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+      z-index: 2;
+    }
+
+    .player-fallback-bar {
+      background: #EAE3D5;
+      border-top: 1px solid var(--line-color);
+      padding: 8px 14px;
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .player-fallback-bar a {
+      color: var(--accent-rust);
+      font-weight: 700;
+      text-decoration: underline;
+    }
+
+    /* --- Now & Find Me 嚴格兩欄式排版 --- */
+    .split-section {
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      gap: 48px;
+      padding: 68px 0 36px;
+      align-items: start;
+    }
+
+    .taped-photo-wrap {
+      position: relative;
+      width: 155px;
+      margin-top: 12px;
+    }
+
+    .washi-tape {
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%) rotate(-3deg);
+      width: 78px;
+      height: 22px;
+      background: rgba(226, 216, 190, 0.85);
+      border-left: 2px dashed rgba(180, 168, 140, 0.55);
+      border-right: 2px dashed rgba(180, 168, 140, 0.55);
+      box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+      z-index: 2;
+    }
+
+    .taped-photo {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      display: block;
+      border: 4px solid #FFFDF9;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+      background: #E5DFD3;
+    }
+
+    .tilt-left { transform: rotate(-2.2deg); }
+    .tilt-right { transform: rotate(1.8deg); }
+
+    /* 個人照片復古暖米銀灰底片色調，與 #F5F0E6 紙張背景融合 */
+    .photo-frame-vintage {
+      position: relative;
+      display: block;
+      transform: rotate(1.8deg);
+      border: 4px solid #FFFDF9;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+      background: #E5DFD3;
+      overflow: hidden;
+    }
+
+    .photo-frame-vintage img {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      display: block;
+      filter: grayscale(0.68) sepia(0.16) contrast(0.92) brightness(1.03);
+    }
+
+    .photo-frame-vintage::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(245, 240, 230, 0.14);
+      mix-blend-mode: multiply;
+      pointer-events: none;
+    }
+
+    .photo-caption {
+      margin-top: 12px;
+      font-family: 'Caveat', cursive;
+      font-size: 1.2rem;
+      font-style: italic;
+      color: var(--ink-muted);
+      text-align: center;
+    }
+
+    .now-title {
+      font-family: 'Caveat', cursive;
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+      line-height: 1.2;
+    }
+
+    .now-body p {
+      font-size: 0.92rem;
+      line-height: 1.85;
+      margin-bottom: 18px;
+      max-width: 540px;
+    }
+
+    /* 黃黑斜紋 UNDER CONSTRUCTION 施工徽章 */
+    .construction-badge {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 6px;
+      border: 2px solid var(--ink-black);
+      background: repeating-linear-gradient(
+        -45deg,
+        #F2C94C,
+        #F2C94C 8px,
+        #22201E 8px,
+        #22201E 16px
+      );
+      transform: rotate(-0.8deg);
+      box-shadow: 3px 3px 0px rgba(30, 28, 26, 0.12);
+    }
+
+    .construction-inner {
+      background: var(--bg-paper);
+      border: 1.5px solid var(--ink-black);
+      padding: 4px 14px;
+      font-family: 'Courier Prime', monospace;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      color: var(--ink-black);
+    }
+
+    /* Find Me 聯絡資訊與 Email 一鍵複製 */
+    .find-bio-small {
+      font-family: 'Caveat', cursive;
+      font-size: 1.25rem;
+      font-style: italic;
+      color: var(--ink-muted);
+      margin-top: 42px;
+      margin-bottom: 10px;
+    }
+
+    .find-partner {
+      font-size: 0.92rem;
+      margin-bottom: 28px;
+    }
+
+    .find-linkedin {
+      display: inline-block;
+      font-family: 'Caveat', cursive;
+      font-size: 2.7rem;
+      font-weight: 700;
+      font-style: italic;
+      margin-bottom: 10px;
+      transition: color 0.2s;
+    }
+
+    .find-linkedin:hover, .copy-email-btn:hover {
+      color: var(--accent-rust);
+    }
+
+    .email-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    .copy-email-btn {
+      background: none;
+      border: none;
+      padding: 0;
+      font-family: 'Caveat', cursive;
+      font-size: 2.1rem;
+      font-weight: 700;
+      font-style: italic;
+      color: var(--ink-black);
+      transition: color 0.2s;
+    }
+
+    .copied-toast {
+      font-family: 'Caveat', cursive;
+      font-size: 1.35rem;
+      font-weight: 700;
+      font-style: italic;
+      color: var(--accent-rust);
+      opacity: 0;
+      transform: translateY(4px) rotate(-3deg);
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      pointer-events: none;
+    }
+
+    .copied-toast.show {
+      opacity: 1;
+      transform: translateY(0) rotate(-3deg);
+    }
+
+    .mailto-sub {
+      display: inline-block;
+      margin-top: 6px;
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+    }
+
+    .mailto-sub:hover {
+      color: var(--ink-black);
+      text-decoration: underline;
+    }
+
+    /* --- 頁尾與 90 年代懷舊計數器 --- */
+    footer {
+      margin-top: 84px;
+      padding-bottom: 56px;
+    }
+
+    .footer-line {
+      border-top: 1px solid var(--line-color);
+      padding-top: 24px;
+      text-align: right;
+      font-family: 'Caveat', cursive;
+      font-size: 1.25rem;
+      font-style: italic;
+      color: var(--ink-muted);
+    }
+
+    .retro-bar {
+      margin-top: 32px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 24px;
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+    }
+
+    .counter-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .odometer {
+      display: inline-flex;
+      gap: 2px;
+      background: #111;
+      padding: 2px;
+      border: 1px solid #555;
+    }
+
+    .digit {
+      background: linear-gradient(180deg, #1a1a1a 0%, #333 50%, #111 100%);
+      color: #EAEAEA;
+      font-family: 'Courier Prime', monospace;
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 1px 5px;
+      border: 1px solid #000;
+    }
+
+    .html-badge {
+      background: #D4D0C8;
+      color: #222;
+      border-top: 2px solid #FFFFFF;
+      border-left: 2px solid #FFFFFF;
+      border-right: 2px solid #808080;
+      border-bottom: 2px solid #808080;
+      padding: 4px 14px;
+      text-align: center;
+      line-height: 1.15;
+      font-family: 'Courier Prime', monospace;
+    }
+
+    .html-badge span {
+      display: block;
+      font-size: 0.58rem;
+      letter-spacing: 1px;
+    }
+
+    .html-badge strong {
+      display: block;
+      font-size: 0.95rem;
+      letter-spacing: 2px;
+    }
+
+    @media (max-width: 680px) {
+      .split-section {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+      .work-name {
+        font-size: 2.1rem;
+      }
+      .player-ratio.linkedin-mode {
+        min-height: 320px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- 頂部導覽 -->
+    <header>
+      <a href="#" class="brand">Chia Liang</a>
+      <nav>
+        <a href="#work">
+          work
+          <svg class="scribble-nav" viewBox="0 0 60 11" preserveAspectRatio="none">
+            <path d="M1,6 Q17,2 34,7 T59,4" stroke="#1E1C1A" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+            <path d="M6,9 Q28,7 53,9" stroke="#1E1C1A" stroke-width="1.1" fill="none" stroke-linecap="round"/>
+          </svg>
+        </a>
+        <a href="#now">
+          now
+          <svg class="scribble-nav" viewBox="0 0 50 11" preserveAspectRatio="none">
+            <path d="M2,4 C14,8 28,2 48,6" stroke="#1E1C1A" stroke-width="1.9" fill="none" stroke-linecap="round"/>
+            <path d="M4,8 C20,6 35,9 44,7" stroke="#1E1C1A" stroke-width="1.1" fill="none" stroke-linecap="round"/>
+          </svg>
+        </a>
+        <a href="#find-me">
+          find me
+          <svg class="scribble-nav" viewBox="0 0 80 11" preserveAspectRatio="none">
+            <path d="M1,6 Q24,2 45,6 T79,3" stroke="#1E1C1A" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+            <path d="M10,9 Q42,6 70,9" stroke="#1E1C1A" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+          </svg>
+        </a>
+      </nav>
+    </header>
+
+    <!-- 主視覺 Hero -->
+    <section class="hero">
+      <h1 class="hero-text">
+        I write and produce<br>
+        streaming series, social videos,<br>
+        commercials, and music<br>
+        with 
+        <span class="highlight-wrap">
+          state-of-the-art AI
+          <svg class="highlight-oval" viewBox="0 0 320 70" fill="none" preserveAspectRatio="none">
+            <path d="M12,38 C10,14 95,4 175,6 C265,8 312,20 310,38 C308,56 235,65 150,63 C60,61 6,50 18,30" 
+                  stroke="#9E3B16" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+        </span>.
+        <!-- 8 格定格機械舞（Popping & Locking）復古 CRT 老電腦機器人 + 漂浮像素音符 -->
+        <svg class="crt-bot" width="76" height="68" viewBox="0 0 74 68" fill="none">
+          <!-- 左側漂浮單音符 ♪（與原版截圖一致的位置與紅棕色調） -->
+          <g class="note-left" shape-rendering="crispEdges">
+            <rect x="6" y="10" width="2" height="9" fill="#9E3B16"/>
+            <rect x="8" y="10" width="3" height="2" fill="#9E3B16"/>
+            <rect x="10" y="12" width="2" height="2" fill="#9E3B16"/>
+            <rect x="3" y="17" width="5" height="3.5" fill="#9E3B16"/>
+          </g>
+
+          <!-- 右側漂浮雙連音符 ♫ -->
+          <g class="note-right" shape-rendering="crispEdges">
+            <rect x="62" y="12" width="2" height="8" fill="#9E3B16"/>
+            <rect x="68" y="10" width="2" height="8" fill="#9E3B16"/>
+            <rect x="62" y="10" width="8" height="2.5" fill="#9E3B16"/>
+            <rect x="59" y="18" width="4.5" height="3" fill="#9E3B16"/>
+            <rect x="65" y="16" width="4.5" height="3" fill="#9E3B16"/>
+          </g>
+
+          <!-- 左機械臂（90度折角關節） -->
+          <g class="bot-arm-l">
+            <path d="M20,45 L13,45 L13,37" stroke="#22201E" stroke-width="2.8" stroke-linecap="square" stroke-linejoin="miter"/>
+            <rect x="10.5" y="34.5" width="5" height="4" fill="#E85D2A" stroke="#22201E" stroke-width="1.5"/>
+          </g>
+          <!-- 右機械臂（90度折角關節） -->
+          <g class="bot-arm-r">
+            <path d="M52,45 L59,45 L59,37" stroke="#22201E" stroke-width="2.8" stroke-linecap="square" stroke-linejoin="miter"/>
+            <rect x="56.5" y="34.5" width="5" height="4" fill="#E85D2A" stroke="#22201E" stroke-width="1.5"/>
+          </g>
+          <!-- 左機械腿 -->
+          <g class="bot-leg-l">
+            <path d="M29,56 L29,64 L24,64" stroke="#22201E" stroke-width="3" stroke-linecap="square"/>
+          </g>
+          <!-- 右機械腿 -->
+          <g class="bot-leg-r">
+            <path d="M43,56 L43,64 L48,64" stroke="#22201E" stroke-width="3" stroke-linecap="square"/>
+          </g>
+          <!-- 復古桌機主機底座與軟碟機 -->
+          <rect x="21" y="42" width="30" height="14" rx="2" fill="#CFC7B6" stroke="#22201E" stroke-width="2.2"/>
+          <line x1="34" y1="49" x2="47" y2="49" stroke="#22201E" stroke-width="2.2" stroke-linecap="square"/>
+          <circle class="bot-led-1" cx="26" cy="49" r="2" fill="#7BF29C" stroke="#22201E" stroke-width="1"/>
+          <circle class="bot-led-2" cx="30.5" cy="49" r="2" fill="#E85D2A" stroke="#22201E" stroke-width="1"/>
+          <!-- 老舊 CRT 螢幕頭 -->
+          <g class="bot-head">
+            <!-- 天線 -->
+            <path d="M36,14 L30,8 M36,14 L43,9" stroke="#22201E" stroke-width="2" stroke-linecap="square"/>
+            <rect x="28" y="6.5" width="3.5" height="3.5" fill="#E85D2A" stroke="#22201E" stroke-width="1"/>
+            <rect x="41.5" y="7.5" width="3.5" height="3.5" fill="#E85D2A" stroke="#22201E" stroke-width="1"/>
+            <!-- 米白厚 CRT 外殼 -->
+            <rect x="16" y="14" width="40" height="27" rx="3" fill="#E5DEC9" stroke="#22201E" stroke-width="2.2"/>
+            <!-- 綠色 CRT 映像管螢幕 -->
+            <rect x="20" y="18" width="32" height="18" rx="2" fill="#1B362A" stroke="#22201E" stroke-width="1.6"/>
+            <!-- 螢幕復古斜向反光 -->
+            <path d="M23,20.5 L27,20.5" stroke="#53A876" stroke-width="1.5" stroke-linecap="square"/>
+            <!-- 8-bit 機械表情眼睛與嘴巴 -->
+            <rect x="26" y="24" width="4" height="3" fill="#7BF29C"/>
+            <rect x="42" y="24" width="4" height="3" fill="#7BF29C"/>
+            <path d="M32,30 L34,32 L38,32 L40,30" stroke="#7BF29C" stroke-width="2" fill="none" stroke-linecap="square"/>
+            <!-- 螢幕下緣調頻旋鈕 -->
+            <rect x="46" y="37.5" width="2.5" height="2" fill="#9E3B16"/>
+            <rect x="49.5" y="37.5" width="2.5" height="2" fill="#22201E"/>
+          </g>
+        </svg>
+      </h1>
+
+      <a href="#work" class="hero-cta">work ↓</a>
+    </section>
+  </div>
+
+  <!-- 雙線 8-bit 像素復古跑馬燈（低調統一墨色星號） -->
+  <div class="marquee-bar">
+    <div class="marquee-track">
+      ★ NOW WITH STATE-OF-THE-ART AI ★ THANKS FOR VISITING ★ WELCOME TO MY HOMEPAGE ★ NOW WITH STATE-OF-THE-ART AI ★ THANKS FOR VISITING ★ WELCOME TO MY HOMEPAGE ★ NOW WITH STATE-OF-THE-ART AI ★ THANKS FOR VISITING ★ WELCOME TO MY HOMEPAGE ★ NOW WITH STATE-OF-THE-ART AI ★ THANKS FOR VISITING ★ WELCOME TO MY HOMEPAGE 
+    </div>
+  </div>
+
+  <div class="container">
+    <!-- Work 作品集區（無 01~05 編號、無底部平台指標） -->
+    <section id="work">
+      <h2 class="section-title">
+        Work
+        <svg class="scribble-heading" viewBox="0 0 90 14" preserveAspectRatio="none">
+          <path d="M2,7 C24,3 54,10 88,5" stroke="#1E1C1A" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+          <path d="M7,11 C34,8 58,13 80,9" stroke="#1E1C1A" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+        </svg>
+      </h2>
+
+      <div class="work-list">
+        <!-- BMW -->
+        <article class="work-item">
+          <div class="work-content">
+            <div class="work-header">
+              <h3 class="work-name">BMW</h3>
+              <span class="work-badge">[ Featured Selection ]</span>
+              <button class="play-btn" 
+                      data-type="linkedin" 
+                      data-embed="https://www.linkedin.com/embed/feed/update/urn:li:activity:7496401891086589952?collapsed=1" 
+                      data-url="https://www.linkedin.com/feed/update/urn:li:activity:7496401891086589952/">← play</button>
+            </div>
+            <p class="work-desc">BMW Dogs · Spec commercial</p>
+            <div class="inline-player-wrap"></div>
+          </div>
+        </article>
+
+        <!-- Bitch New York -->
+        <article class="work-item">
+          <div class="work-content">
+            <div class="work-header">
+              <h3 class="work-name">Bitch New York</h3>
+              <span class="work-badge">[ Winner ]</span>
+              <button class="play-btn" 
+                      data-type="linkedin" 
+                      data-embed="https://www.linkedin.com/embed/feed/update/urn:li:activity:7505823636818305024?collapsed=1" 
+                      data-url="https://www.linkedin.com/feed/update/urn:li:activity:7505823636818305024/">← play</button>
+            </div>
+            <p class="work-desc">Bitch New York Halloween · Spec commercial</p>
+            <div class="inline-player-wrap"></div>
+          </div>
+        </article>
+
+        <!-- Pollo.ai -->
+        <article class="work-item">
+          <div class="work-content">
+            <div class="work-header">
+              <h3 class="work-name">Pollo.ai</h3>
+              <button class="play-btn" 
+                      data-type="youtube" 
+                      data-embed="https://www.youtube.com/embed/VbimBYPV3sM" 
+                      data-url="https://www.youtube.com/watch?v=VbimBYPV3sM">← play</button>
+            </div>
+            <p class="work-desc">Worst Coworker During A Zombie Apocalypse · Spec commercial</p>
+            <div class="inline-player-wrap"></div>
+          </div>
+        </article>
+
+        <!-- Seasalt.ai -->
+        <article class="work-item">
+          <div class="work-content">
+            <div class="work-header">
+              <h3 class="work-name">Seasalt.ai</h3>
+              <button class="play-btn" 
+                      data-type="youtube" 
+                      data-embed="https://www.youtube.com/embed/xl7vb_Eu6RE" 
+                      data-url="https://www.youtube.com/watch?v=xl7vb_Eu6RE">← play</button>
+            </div>
+            <p class="work-desc">You Have No Idea How They Do 24/7 · Spec commercial</p>
+            <div class="inline-player-wrap"></div>
+          </div>
+        </article>
+
+        <!-- Heineken -->
+        <article class="work-item">
+          <div class="work-content">
+            <div class="work-header">
+              <h3 class="work-name">Heineken</h3>
+              <button class="play-btn" 
+                      data-type="youtube" 
+                      data-embed="https://www.youtube.com/embed/2YPTZU1si0Q" 
+                      data-url="https://www.youtube.com/watch?v=2YPTZU1si0Q">← play</button>
+            </div>
+            <p class="work-desc">Don’t Say “Next Time” to Your Dog · Spec commercial</p>
+            <div class="inline-player-wrap"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Now 近況區（兩欄排版 + UNDER CONSTRUCTION 施工徽章） -->
+    <section id="now" class="split-section">
+      <div>
+        <h2 class="section-title">
+          Now
+          <svg class="scribble-heading" viewBox="0 0 80 14" preserveAspectRatio="none">
+            <path d="M3,8 Q28,3 52,8 T78,4" stroke="#1E1C1A" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+            <path d="M1,11 Q36,13 72,9" stroke="#1E1C1A" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+          </svg>
+        </h2>
+        <div class="taped-photo-wrap">
+          <div class="washi-tape"></div>
+          <img src="barkley.jpg" 
+               alt="Barkley the Cat 2017 film" 
+               class="taped-photo tilt-left"
+               onerror="this.onerror=null; this.src='data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 180 240%27%3E%3Crect width=%27180%27 height=%27240%27 fill=%27%234A90D9%27/%3E%3Crect x=%270%27 y=%27135%27 width=%2745%27 height=%27105%27 fill=%27%235D738A%27/%3E%3Crect x=%27135%27 y=%27125%27 width=%2745%27 height=%27115%27 fill=%27%234A6075%27/%3E%3Crect x=%2735%27 y=%27158%27 width=%27110%27 height=%2782%27 fill=%27%23D98A4E%27/%3E%3Cpolygon points=%2762,140 54,108 78,125%27 fill=%27%23F2994A%27/%3E%3Cpolygon points=%27118,140 126,108 102,125%27 fill=%27%23F2994A%27/%3E%3Ccircle cx=%2790%27 cy=%27148%27 r=%2732%27 fill=%27%23F2994A%27/%3E%3Cellipse cx=%2790%27 cy=%27156%27 rx=%2722%27 ry=%2716%27 fill=%27%23FFF6E5%27/%3E%3Ccircle cx=%2779%27 cy=%27144%27 r=%275%27 fill=%27%23222%27/%3E%3Ccircle cx=%27101%27 cy=%27144%27 r=%275%27 fill=%27%23222%27/%3E%3Cpolygon points=%2787,151 93,151 90,155%27 fill=%27%23E85D2A%27/%3E%3Crect x=%2766%27 y=%27176%27 width=%2748%27 height=%2710%27 rx=%274%27 fill=%27%23D6362C%27/%3E%3Crect x=%2716%27 y=%2718%27 width=%27148%27 height=%2744%27 rx=%276%27 fill=%27rgba(255,253,245,0.92)%27/%3E%3Ctext x=%2790%27 y=%2740%27 text-anchor=%27middle%27 font-family=%27cursive%27 font-weight=%27bold%27 font-size=%2720%27 fill=%27%23D6362C%27%3EBarkley the Cat%3C/text%3E%3Ctext x=%2790%27 y=%2754%27 text-anchor=%27middle%27 font-family=%27monospace%27 font-weight=%27bold%27 font-size=%279%27 fill=%27%231E1C1A%27%3E2017 FILM%3C/text%3E%3C/svg%3E';" />
+          <div class="photo-caption">the 2017 film</div>
+        </div>
+      </div>
+
+      <div class="now-body">
+        <h3 class="now-title">Barkley the Cat</h3>
+        <p>
+          An AI streaming series, now in production. Based on the Golden Bell-winning Taiwanese IP; the 2017 animated film was Golden Horse-nominated.
+        </p>
+        <p>
+          I do the opening and ending songs, score, visuals, art direction, and co-writing.
+        </p>
+        <div class="construction-badge">
+          <div class="construction-inner">UNDER CONSTRUCTION</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Find Me 聯絡區 -->
+    <section id="find-me" class="split-section">
+      <div>
+        <h2 class="section-title">
+          find me →
+          <svg class="scribble-heading" viewBox="0 0 130 14" preserveAspectRatio="none">
+            <path d="M2,6 C34,11 78,2 126,7" stroke="#1E1C1A" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+            <path d="M8,11 C48,7 86,13 118,9" stroke="#1E1C1A" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+          </svg>
+        </h2>
+        <div class="taped-photo-wrap">
+          <div class="washi-tape"></div>
+          <div class="photo-frame-vintage">
+            <img src="IMG_3262.jpg" 
+                 alt="Chia Liang" 
+                 onerror="this.onerror=null; this.src='data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 180 240%27%3E%3Crect width=%27180%27 height=%27240%27 fill=%27%23CFCAC0%27/%3E%3Crect x=%2795%27 y=%270%27 width=%2785%27 height=%27240%27 fill=%27%23B5AFA4%27/%3E%3Crect x=%2724%27 y=%27128%27 width=%2744%27 height=%2758%27 rx=%2710%27 fill=%27%232A2927%27/%3E%3Cpath d=%27M22,240 C26,184 55,168 90,168 C125,168 154,184 158,240 Z%27 fill=%27%23EAE4D7%27/%3E%3Cpolygon points=%2774,168 90,218 106,168%27 fill=%27%23232220%27/%3E%3Crect x=%2778%27 y=%27144%27 width=%2724%27 height=%2728%27 fill=%27%23C99F84%27/%3E%3Cellipse cx=%2790%27 cy=%27112%27 rx=%2731%27 ry=%2739%27 fill=%27%23D6AC90%27/%3E%3Cpath d=%27M58,105 C56,66 124,66 122,105 C116,84 64,84 58,105 Z%27 fill=%27%23262320%27/%3E%3Ccircle cx=%2778%27 cy=%27110%27 r=%273%27 fill=%27%23262320%27/%3E%3Ccircle cx=%27102%27 cy=%27110%27 r=%273%27 fill=%27%23262320%27/%3E%3Cpath d=%27M81,134 Q90,137 99,134%27 stroke=%27%238C5E49%27 stroke-width=%272.2%27 fill=%27none%27/%3E%3C/svg%3E';" />
+          </div>
+          <div class="photo-caption">Chia Liang, Taipei</div>
+        </div>
+      </div>
+
+      <div>
+        <p class="find-bio-small">Writer, director, editor. AI visuals and music.</p>
+        <p class="find-partner">Creative Partner — Pollo.ai / Vidu</p>
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener" class="find-linkedin">LinkedIn ↗</a>
+        <div class="email-row">
+          <button type="button" class="copy-email-btn" id="copy-email-btn" data-email="wes.liang9@gmail.com" title="Click to copy email">wes.liang9@gmail.com</button>
+          <span class="copied-toast" id="copied-toast">copied! ✓</span>
+        </div>
+        <a href="mailto:wes.liang9@gmail.com" class="mailto-sub">open mail ↗</a>
+      </div>
+    </section>
+
+    <!-- 頁尾 -->
+    <footer>
+      <div class="footer-line">© 2026</div>
+      <div class="retro-bar">
+        <div class="counter-group">
+          <span>You are visitor No.</span>
+          <div class="odometer" id="visitor-counter">
+            <span class="digit">0</span>
+            <span class="digit">0</span>
+            <span class="digit">0</span>
+            <span class="digit">0</span>
+            <span class="digit">0</span>
+            <span class="digit">1</span>
+          </div>
+        </div>
+        <div>Best viewed at 1024 × 768</div>
+        <div class="html-badge">
+          <span>POWERED BY</span>
+          <strong>HTML</strong>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // 頁內展開播放器控制
+    document.querySelectorAll('.play-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const content = btn.closest('.work-content');
+        const playerWrap = content.querySelector('.inline-player-wrap');
+        const isCurrentlyOpen = playerWrap.classList.contains('open');
+
+        // 先收合並停止所有正在播放的區塊
+        document.querySelectorAll('.inline-player-wrap.open').forEach(wrap => {
+          wrap.classList.remove('open');
+          wrap.innerHTML = '';
+        });
+        document.querySelectorAll('.play-btn').forEach(b => {
+          b.textContent = '← play';
+        });
+
+        // 展開並載入目前點擊的作品
+        if (!isCurrentlyOpen) {
+          const type = btn.dataset.type;
+          const embedUrl = btn.dataset.embed;
+          const originalUrl = btn.dataset.url;
+
+          if (type === 'linkedin') {
+            playerWrap.innerHTML = `
+              <div class="player-ratio linkedin-mode">
+                <iframe src="${embedUrl}" allowfullscreen title="LinkedIn Video Player"></iframe>
+              </div>
+              <div class="player-fallback-bar">
+                <span>若瀏覽器隱私設定阻擋了 LinkedIn 內嵌播放器：</span>
+                <a href="${originalUrl}" target="_blank" rel="noopener">直接前往 LinkedIn 觀看 ↗</a>
+              </div>
+            `;
+          } else {
+            playerWrap.innerHTML = `
+              <div class="player-ratio">
+                <iframe src="${embedUrl}?autoplay=1&rel=0" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen title="YouTube Video Player"></iframe>
+              </div>
+            `;
+          }
+
+          playerWrap.classList.add('open');
+          btn.textContent = '✕ close';
+        }
+      });
+    });
+
+    // Email 一鍵複製與手寫 copied! 提示
+    const copyBtn = document.getElementById('copy-email-btn');
+    const copiedToast = document.getElementById('copied-toast');
+    let toastTimer = null;
+
+    if (copyBtn && copiedToast) {
+      copyBtn.addEventListener('click', () => {
+        const email = copyBtn.dataset.email;
+        const showFeedback = () => {
+          copiedToast.classList.add('show');
+          clearTimeout(toastTimer);
+          toastTimer = setTimeout(() => {
+            copiedToast.classList.remove('show');
+          }, 2200);
+        };
+
+        const textarea = document.createElement('textarea');
+        textarea.value = email;
+        textarea.style.position = 'fixed';
+        textarea.style.opacity = '0';
+        document.body.appendChild(textarea);
+        textarea.select();
+        try {
+          document.execCommand('copy');
+          showFeedback();
+        } catch (e) {}
+        document.body.removeChild(textarea);
+      });
+    }
+  </script>
+</body>
+</html>
