@@ -11,7 +11,7 @@
   <meta name="author" content="Chia Liang" />
   <meta name="robots" content="index, follow" />
 
-  <!-- Open Graph / Social Sharing Previews (LinkedIn, Line, Facebook) -->
+  <!-- Open Graph / 社群分享預覽卡片 -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Chia Liang — AI Film Director, Writer & Music Producer" />
   <meta property="og:description" content="I write and produce streaming series, social videos, commercials, and music with state-of-the-art AI." />
@@ -23,7 +23,7 @@
   <meta name="twitter:description" content="I write and produce streaming series, social videos, commercials, and music with state-of-the-art AI." />
   <meta name="twitter:image" content="IMG_3262.jpg" />
 
-  <!-- Schema.org JSON-LD Structured Data -->
+  <!-- Schema.org JSON-LD 結構化資料 -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -38,6 +38,9 @@
       "addressLocality": "Taipei",
       "addressCountry": "TW"
     },
+    "sameAs": [
+      "https://www.linkedin.com/in/chia-wes-liang-92bbb2407/"
+    ],
     "knowsAbout": [
       "AI Filmmaking",
       "Commercial Directing",
@@ -58,10 +61,10 @@
   }
   </script>
 
-  <!-- Google Fonts: Hand-drawn Caveat, Typewriter Special Elite, Courier Prime & 8-bit Press Start 2P -->
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Press+Start+2P&family=Special+Elite&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Noto+Sans+TC:wght@500;700&display=swap" rel="stylesheet">
   
   <style>
     :root {
@@ -69,7 +72,11 @@
       --ink-black: #1E1C1A;
       --ink-muted: #5A544E;
       --accent-rust: #9E3B16;
+      --circle-red: #D92B2B;
       --line-color: #D6CFC2;
+      /* 完整無裁切 32x32 1-bit 經典粗像素箭頭與手指鼠標 */
+      --cursor-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Cpath d='M2 1h1v1h1v1h1v1h1v1h1v1h1v1h1v1h1v1h1v1H7v1h1v3H6v-3H5v-1H4v1H3v1H2V1z' fill='%23000000'/%3E%3Cpath d='M3 3h1v1h1v1h1v1h1v1h1v1h1v1H6v1h1v3H6v-3H5v-1H4v1H3V3z' fill='%23FFFFFF'/%3E%3C/svg%3E") 4 2, auto;
+      --cursor-hand: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Cpath d='M6 1h2v4h4v1h2v5h-1v3H5v-2H4v-2H3V8h2v1h1V1z' fill='%23000000'/%3E%3Cpath d='M7 2h1v5h1V6h1v1h1V6h1v5h-1v2H6v-2H5V9H4v1h1v1h2V2z' fill='%23FFFFFF'/%3E%3C/svg%3E") 12 2, pointer;
     }
 
     * {
@@ -80,27 +87,23 @@
 
     html {
       scroll-behavior: smooth;
-      /* 90 年代經典 1-bit 粗像素箭頭游標 */
-      cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 12 12' shape-rendering='crispEdges'%3E%3Cpath d='M0,0 h1 v1 h1 v1 h1 v1 h1 v1 h1 v1 h1 v1 h1 v1 h1 v1 h-3 v1 h1 v2 h-2 v-2 h-1 v-1 h-1 v1 h-1 v1 h-1 z' fill='%23000000'/%3E%3Cpath d='M1,2 h1 v1 h1 v1 h1 v1 h1 v1 h1 v1 h1 v1 h-3 v2 h1 v1 h-1 v-2 h-1 v-1 h-1 v1 h-1 z' fill='%23FFFFFF'/%3E%3C/svg%3E") 0 0, auto;
+      cursor: var(--cursor-arrow);
     }
 
     body {
       background-color: var(--bg-paper);
       color: var(--ink-black);
-      font-family: 'Courier Prime', monospace;
+      font-family: 'Courier Prime', 'Noto Sans TC', monospace;
       line-height: 1.6;
       overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
+      cursor: var(--cursor-arrow);
     }
 
-    /* 90 年代經典 1-bit 粗像素小手指游標 */
-    a, button, .play-btn, .copy-email-btn, [role="button"] {
-      cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='26' viewBox='0 0 12 13' shape-rendering='crispEdges'%3E%3Cpath d='M4,0 h2 v4 h4 v1 h1 v5 h-1 v2 h-1 v1 h-5 v-1 h-1 v-2 h-1 v-2 h-1 v-2 h2 v1 h1 z' fill='%23000000'/%3E%3Cpath d='M5,1 h1 v4 h1 v-1 h1 v1 h1 v-1 h1 v5 h-1 v2 h-1 v1 h-4 v-1 h-1 v-2 h-1 v-2 h1 v1 h1 z' fill='%23FFFFFF'/%3E%3C/svg%3E") 8 0, pointer;
-    }
-
-    a {
+    a, button {
       color: inherit;
       text-decoration: none;
+      cursor: var(--cursor-hand);
     }
 
     .container {
@@ -152,40 +155,42 @@
       overflow: visible;
     }
 
-    /* --- Hero 主視覺區 --- */
+    /* --- Hero 主視覺區（Caveat 手寫斜體） --- */
     .hero {
       padding: 18px 0 42px;
     }
 
     .hero-text {
-      font-family: 'Special Elite', monospace;
-      font-size: clamp(1.6rem, 3.6vw, 2.45rem);
-      line-height: 1.5;
+      font-family: 'Caveat', cursive;
+      font-size: clamp(2.15rem, 4.6vw, 3.25rem);
+      font-weight: 700;
+      font-style: italic;
+      line-height: 1.28;
       max-width: 820px;
     }
 
     .highlight-wrap {
       position: relative;
       display: inline-block;
-      color: var(--accent-rust);
-      padding: 0 6px;
+      color: var(--ink-black);
+      padding: 0 8px;
     }
 
     .highlight-oval {
       position: absolute;
-      top: -12px;
+      top: -8px;
       left: -10px;
       width: calc(100% + 20px);
-      height: calc(100% + 24px);
+      height: calc(100% + 18px);
       pointer-events: none;
     }
 
-    /* --- 8 格定格機械舞（Popping & Locking）老電腦機器人與漂浮音符 --- */
+    /* --- 8 格定格機械舞（Popping & Locking）可愛 CRT 電腦機器人 + 漂浮音符 --- */
     .crt-bot {
       display: inline-block;
       vertical-align: middle;
       margin-left: 10px;
-      margin-top: -22px;
+      margin-top: -18px;
       transform-origin: bottom center;
       animation: robotBounce 2.4s steps(1, end) infinite;
     }
@@ -218,7 +223,6 @@
     .bot-led-1 { animation: ledBlink1 1.2s steps(1, end) infinite; }
     .bot-led-2 { animation: ledBlink2 1.2s steps(1, end) infinite; }
 
-    /* 音符跳動定格動畫 */
     .note-left {
       animation: noteDanceLeft 1.2s steps(1, end) infinite;
     }
@@ -322,23 +326,24 @@
       transform: translateY(3px);
     }
 
-    /* --- 復古雙線 8-bit 像素跑馬燈 --- */
+    /* --- 雙線打字機復古跑馬燈 --- */
     .marquee-bar {
       border-top: 3px double var(--line-color);
       border-bottom: 3px double var(--line-color);
-      padding: 12px 0;
+      padding: 11px 0;
       margin: 8px 0 56px;
       overflow: hidden;
       white-space: nowrap;
-      font-family: 'Press Start 2P', monospace;
-      font-size: 0.64rem;
-      letter-spacing: 2px;
+      font-family: 'Courier Prime', monospace;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 2.5px;
       color: var(--ink-muted);
     }
 
     .marquee-track {
       display: inline-block;
-      animation: marqueeScroll 32s linear infinite;
+      animation: marqueeScroll 30s linear infinite;
     }
 
     .marquee-bar:hover .marquee-track {
@@ -372,7 +377,7 @@
       overflow: visible;
     }
 
-    /* --- Work 作品列表（無 01~05 編號、無底部平台外連指標） --- */
+    /* --- Work 作品列表 --- */
     .work-list {
       border-top: 1px solid var(--line-color);
     }
@@ -391,7 +396,7 @@
       flex-wrap: wrap;
       align-items: baseline;
       gap: 14px;
-      margin-bottom: 6px;
+      margin-bottom: 4px;
     }
 
     .work-name {
@@ -426,8 +431,11 @@
       text-decoration: underline;
     }
 
+    /* Work 介紹小字（Caveat 手寫斜體） */
     .work-desc {
-      font-size: 0.88rem;
+      font-family: 'Caveat', cursive;
+      font-size: 1.38rem;
+      font-style: italic;
       color: var(--ink-muted);
     }
 
@@ -532,9 +540,8 @@
     }
 
     .tilt-left { transform: rotate(-2.2deg); }
-    .tilt-right { transform: rotate(1.8deg); }
 
-    /* 個人照片復古暖米銀灰底片色調，與 #F5F0E6 紙張背景融合 */
+    /* 個人照片復古暖米銀灰底片色調 */
     .photo-frame-vintage {
       position: relative;
       display: block;
@@ -575,15 +582,19 @@
       font-family: 'Caveat', cursive;
       font-size: 2.5rem;
       font-weight: 700;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
       line-height: 1.2;
     }
 
+    /* Barkley the Cat 內文字體（Caveat 手寫斜體） */
     .now-body p {
-      font-size: 0.92rem;
-      line-height: 1.85;
-      margin-bottom: 18px;
-      max-width: 540px;
+      font-family: 'Caveat', cursive;
+      font-size: 1.52rem;
+      font-style: italic;
+      line-height: 1.48;
+      margin-bottom: 16px;
+      max-width: 560px;
+      color: var(--ink-black);
     }
 
     /* 黃黑斜紋 UNDER CONSTRUCTION 施工徽章 */
@@ -614,81 +625,44 @@
       color: var(--ink-black);
     }
 
-    /* Find Me 聯絡資訊與 Email 一鍵複製 */
+    /* Find Me 聯絡資訊（Writer, director... 改為黑色 #1E1C1A） */
     .find-bio-small {
       font-family: 'Caveat', cursive;
-      font-size: 1.25rem;
+      font-size: 1.48rem;
       font-style: italic;
-      color: var(--ink-muted);
+      color: var(--ink-black);
       margin-top: 42px;
-      margin-bottom: 10px;
+      margin-bottom: 6px;
     }
 
     .find-partner {
-      font-size: 0.92rem;
-      margin-bottom: 28px;
-    }
-
-    .find-linkedin {
-      display: inline-block;
       font-family: 'Caveat', cursive;
-      font-size: 2.7rem;
-      font-weight: 700;
+      font-size: 1.48rem;
       font-style: italic;
-      margin-bottom: 10px;
-      transition: color 0.2s;
+      color: var(--ink-black);
+      margin-bottom: 22px;
     }
 
-    .find-linkedin:hover, .copy-email-btn:hover {
-      color: var(--accent-rust);
-    }
-
-    .email-row {
+    .find-links-list {
       display: flex;
-      flex-wrap: wrap;
-      align-items: baseline;
-      gap: 12px;
+      flex-direction: column;
+      gap: 6px;
     }
 
-    .copy-email-btn {
-      background: none;
-      border: none;
-      padding: 0;
-      font-family: 'Caveat', cursive;
-      font-size: 2.1rem;
-      font-weight: 700;
-      font-style: italic;
-      color: var(--ink-black);
-      transition: color 0.2s;
-    }
-
-    .copied-toast {
-      font-family: 'Caveat', cursive;
-      font-size: 1.35rem;
-      font-weight: 700;
-      font-style: italic;
-      color: var(--accent-rust);
-      opacity: 0;
-      transform: translateY(4px) rotate(-3deg);
-      transition: opacity 0.2s ease, transform 0.2s ease;
-      pointer-events: none;
-    }
-
-    .copied-toast.show {
-      opacity: 1;
-      transform: translateY(0) rotate(-3deg);
-    }
-
-    .mailto-sub {
+    .find-link-sub {
       display: inline-block;
-      margin-top: 6px;
-      font-size: 0.8rem;
+      width: fit-content;
+      font-family: 'Caveat', cursive;
+      font-size: 1.45rem;
+      font-weight: 600;
+      font-style: italic;
       color: var(--ink-muted);
+      transition: color 0.2s, transform 0.15s;
     }
 
-    .mailto-sub:hover {
-      color: var(--ink-black);
-      text-decoration: underline;
+    .find-link-sub:hover {
+      color: var(--accent-rust);
+      transform: translateX(3px);
     }
 
     /* --- 頁尾與 90 年代懷舊計數器 --- */
@@ -812,7 +786,7 @@
       </nav>
     </header>
 
-    <!-- 主視覺 Hero -->
+    <!-- 主視覺 Hero（紅色手繪橢圓外框） -->
     <section class="hero">
       <h1 class="hero-text">
         I write and produce<br>
@@ -823,12 +797,12 @@
           state-of-the-art AI
           <svg class="highlight-oval" viewBox="0 0 320 70" fill="none" preserveAspectRatio="none">
             <path d="M12,38 C10,14 95,4 175,6 C265,8 312,20 310,38 C308,56 235,65 150,63 C60,61 6,50 18,30" 
-                  stroke="#9E3B16" stroke-width="2.2" stroke-linecap="round"/>
+                  stroke="#D92B2B" stroke-width="2.4" stroke-linecap="round"/>
           </svg>
         </span>.
-        <!-- 8 格定格機械舞（Popping & Locking）復古 CRT 老電腦機器人 + 漂浮像素音符 -->
+        <!-- 8 格定格機械舞（Popping & Locking）可愛 CRT 電腦機器人 + 漂浮音符 -->
         <svg class="crt-bot" width="76" height="68" viewBox="0 0 74 68" fill="none">
-          <!-- 左側漂浮單音符 ♪（與原版截圖一致的位置與紅棕色調） -->
+          <!-- 左側漂浮單音符 ♪ -->
           <g class="note-left" shape-rendering="crispEdges">
             <rect x="6" y="10" width="2" height="9" fill="#9E3B16"/>
             <rect x="8" y="10" width="3" height="2" fill="#9E3B16"/>
@@ -845,12 +819,12 @@
             <rect x="65" y="16" width="4.5" height="3" fill="#9E3B16"/>
           </g>
 
-          <!-- 左機械臂（90度折角關節） -->
+          <!-- 左機械臂 -->
           <g class="bot-arm-l">
             <path d="M20,45 L13,45 L13,37" stroke="#22201E" stroke-width="2.8" stroke-linecap="square" stroke-linejoin="miter"/>
             <rect x="10.5" y="34.5" width="5" height="4" fill="#E85D2A" stroke="#22201E" stroke-width="1.5"/>
           </g>
-          <!-- 右機械臂（90度折角關節） -->
+          <!-- 右機械臂 -->
           <g class="bot-arm-r">
             <path d="M52,45 L59,45 L59,37" stroke="#22201E" stroke-width="2.8" stroke-linecap="square" stroke-linejoin="miter"/>
             <rect x="56.5" y="34.5" width="5" height="4" fill="#E85D2A" stroke="#22201E" stroke-width="1.5"/>
@@ -870,21 +844,15 @@
           <circle class="bot-led-2" cx="30.5" cy="49" r="2" fill="#E85D2A" stroke="#22201E" stroke-width="1"/>
           <!-- 老舊 CRT 螢幕頭 -->
           <g class="bot-head">
-            <!-- 天線 -->
             <path d="M36,14 L30,8 M36,14 L43,9" stroke="#22201E" stroke-width="2" stroke-linecap="square"/>
             <rect x="28" y="6.5" width="3.5" height="3.5" fill="#E85D2A" stroke="#22201E" stroke-width="1"/>
             <rect x="41.5" y="7.5" width="3.5" height="3.5" fill="#E85D2A" stroke="#22201E" stroke-width="1"/>
-            <!-- 米白厚 CRT 外殼 -->
             <rect x="16" y="14" width="40" height="27" rx="3" fill="#E5DEC9" stroke="#22201E" stroke-width="2.2"/>
-            <!-- 綠色 CRT 映像管螢幕 -->
             <rect x="20" y="18" width="32" height="18" rx="2" fill="#1B362A" stroke="#22201E" stroke-width="1.6"/>
-            <!-- 螢幕復古斜向反光 -->
             <path d="M23,20.5 L27,20.5" stroke="#53A876" stroke-width="1.5" stroke-linecap="square"/>
-            <!-- 8-bit 機械表情眼睛與嘴巴 -->
             <rect x="26" y="24" width="4" height="3" fill="#7BF29C"/>
             <rect x="42" y="24" width="4" height="3" fill="#7BF29C"/>
             <path d="M32,30 L34,32 L38,32 L40,30" stroke="#7BF29C" stroke-width="2" fill="none" stroke-linecap="square"/>
-            <!-- 螢幕下緣調頻旋鈕 -->
             <rect x="46" y="37.5" width="2.5" height="2" fill="#9E3B16"/>
             <rect x="49.5" y="37.5" width="2.5" height="2" fill="#22201E"/>
           </g>
@@ -895,7 +863,7 @@
     </section>
   </div>
 
-  <!-- 雙線 8-bit 像素復古跑馬燈（低調統一墨色星號） -->
+  <!-- 雙線打字機復古跑馬燈 -->
   <div class="marquee-bar">
     <div class="marquee-track">
       ★ NOW WITH STATE-OF-THE-ART AI ★ THANKS FOR VISITING ★ WELCOME TO MY HOMEPAGE ★ NOW WITH STATE-OF-THE-ART AI ★ THANKS FOR VISITING ★ WELCOME TO MY HOMEPAGE ★ NOW WITH STATE-OF-THE-ART AI ★ THANKS FOR VISITING ★ WELCOME TO MY HOMEPAGE ★ NOW WITH STATE-OF-THE-ART AI ★ THANKS FOR VISITING ★ WELCOME TO MY HOMEPAGE 
@@ -903,7 +871,7 @@
   </div>
 
   <div class="container">
-    <!-- Work 作品集區（無 01~05 編號、無底部平台指標） -->
+    <!-- Work 作品集區 -->
     <section id="work">
       <h2 class="section-title">
         Work
@@ -993,7 +961,7 @@
       </div>
     </section>
 
-    <!-- Now 近況區（兩欄排版 + UNDER CONSTRUCTION 施工徽章） -->
+    <!-- Now 近況區 -->
     <section id="now" class="split-section">
       <div>
         <h2 class="section-title">
@@ -1027,14 +995,14 @@
       </div>
     </section>
 
-    <!-- Find Me 聯絡區 -->
+    <!-- Find Me 聯絡區（黑色文字、無箭頭標題、低調尺寸聯絡連結） -->
     <section id="find-me" class="split-section">
       <div>
         <h2 class="section-title">
-          find me →
-          <svg class="scribble-heading" viewBox="0 0 130 14" preserveAspectRatio="none">
-            <path d="M2,6 C34,11 78,2 126,7" stroke="#1E1C1A" stroke-width="2.4" fill="none" stroke-linecap="round"/>
-            <path d="M8,11 C48,7 86,13 118,9" stroke="#1E1C1A" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+          find me
+          <svg class="scribble-heading" viewBox="0 0 110 14" preserveAspectRatio="none">
+            <path d="M2,6 C28,11 66,2 106,7" stroke="#1E1C1A" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+            <path d="M8,11 C40,7 72,13 98,9" stroke="#1E1C1A" stroke-width="1.3" fill="none" stroke-linecap="round"/>
           </svg>
         </h2>
         <div class="taped-photo-wrap">
@@ -1051,12 +1019,10 @@
       <div>
         <p class="find-bio-small">Writer, director, editor. AI visuals and music.</p>
         <p class="find-partner">Creative Partner — Pollo.ai / Vidu</p>
-        <a href="https://www.linkedin.com" target="_blank" rel="noopener" class="find-linkedin">LinkedIn ↗</a>
-        <div class="email-row">
-          <button type="button" class="copy-email-btn" id="copy-email-btn" data-email="wes.liang9@gmail.com" title="Click to copy email">wes.liang9@gmail.com</button>
-          <span class="copied-toast" id="copied-toast">copied! ✓</span>
+        <div class="find-links-list">
+          <a href="https://www.linkedin.com/in/chia-wes-liang-92bbb2407/" target="_blank" rel="noopener" class="find-link-sub">LinkedIn ↗</a>
+          <a href="mailto:wes.liang9@gmail.com" class="find-link-sub">open mail ↗</a>
         </div>
-        <a href="mailto:wes.liang9@gmail.com" class="mailto-sub">open mail ↗</a>
       </div>
     </section>
 
@@ -1092,7 +1058,6 @@
         const playerWrap = content.querySelector('.inline-player-wrap');
         const isCurrentlyOpen = playerWrap.classList.contains('open');
 
-        // 先收合並停止所有正在播放的區塊
         document.querySelectorAll('.inline-player-wrap.open').forEach(wrap => {
           wrap.classList.remove('open');
           wrap.innerHTML = '';
@@ -1101,7 +1066,6 @@
           b.textContent = '← play';
         });
 
-        // 展開並載入目前點擊的作品
         if (!isCurrentlyOpen) {
           const type = btn.dataset.type;
           const embedUrl = btn.dataset.embed;
@@ -1130,36 +1094,6 @@
         }
       });
     });
-
-    // Email 一鍵複製與手寫 copied! 提示
-    const copyBtn = document.getElementById('copy-email-btn');
-    const copiedToast = document.getElementById('copied-toast');
-    let toastTimer = null;
-
-    if (copyBtn && copiedToast) {
-      copyBtn.addEventListener('click', () => {
-        const email = copyBtn.dataset.email;
-        const showFeedback = () => {
-          copiedToast.classList.add('show');
-          clearTimeout(toastTimer);
-          toastTimer = setTimeout(() => {
-            copiedToast.classList.remove('show');
-          }, 2200);
-        };
-
-        const textarea = document.createElement('textarea');
-        textarea.value = email;
-        textarea.style.position = 'fixed';
-        textarea.style.opacity = '0';
-        document.body.appendChild(textarea);
-        textarea.select();
-        try {
-          document.execCommand('copy');
-          showFeedback();
-        } catch (e) {}
-        document.body.removeChild(textarea);
-      });
-    }
   </script>
 </body>
 </html>
