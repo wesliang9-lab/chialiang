@@ -1,574 +1,2005 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Chia Liang — AI Film Director, Writer & Music Producer | Taipei</title>
-  <meta name="description" content="Chia Liang is a Taipei-based writer, director, editor, and AI music & visual producer creating streaming series (Barkley the Cat), commercials, and social videos with state-of-the-art AI." />
-  <meta name="keywords" content="Chia Liang, AI Film Director, AI Commercial, AI Music Producer, Barkley the Cat, Pollo.ai, Vidu, Taipei Director, Spec Commercial" />
-  <meta name="author" content="Chia Liang" />
+  <title>Chia Liang — AI Director, Writer &amp; Music Producer</title>
+  <meta name="description" content="Chia Liang is a Taipei-based writer, director, editor, and AI music &amp; visual producer creating streaming series, social videos, commercials, and music with state-of-the-art AI." />
 
-  <!-- Open Graph / 社群分享預覽卡片 -->
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Chia Liang — AI Film Director, Writer & Music Producer" />
-  <meta property="og:description" content="I write and produce streaming series, social videos, commercials, and music with state-of-the-art AI." />
-  <meta property="og:image" content="IMG_3262.jpg" />
+  <!-- Google Fonts: Caveat (Signature Only), Courier Prime (Body & UI), VT323 (Pixel Badge & Counter) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=VT323&display=swap" rel="stylesheet" />
 
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Chia Liang — AI Film Director, Writer & Music Producer" />
-  <meta name="twitter:description" content="I write and produce streaming series, social videos, commercials, and music with state-of-the-art AI." />
-  <meta name="twitter:image" content="IMG_3262.jpg" />
-
-  <!-- Schema.org 結構化資料 -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Chia Liang",
-    "jobTitle": "Writer, Director & AI Visual/Music Producer",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Taipei",
-      "addressCountry": "TW"
-    },
-    "email": "mailto:wes.liang9@gmail.com",
-    "sameAs": [
-      "https://www.linkedin.com/in/chia-wes-liang-92bbb2407/"
-    ],
-    "knowsAbout": [
-      "AI Filmmaking",
-      "AI Commercial Production",
-      "AI Music Composition",
-      "Screenwriting",
-      "Art Direction"
-    ]
-  }
-  </script>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Noto+Sans+TC:wght@500;700&display=swap" rel="stylesheet">
-  
   <style>
-    :root {
-      --bg-paper: #F5F0E6;
-      --bg-work: #EFE9DC;
-      --bg-find: #E9E0CE;
-      --bg-marquee: #EAE2D1;
-      --ink-black: #1E1C1A;
-      --ink-muted: #5A544E;
-      --accent-rust: #9E3B16;
-      --accent-red: #D92B2B;
-      --line-color: #D6CFC2;
-      --cursor-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Cpath d='M2 1h1v1h1v1h1v1h1v1h1v1h1v1h1v1h1v1h1v1H7v1h1v2h1v1H6v-1H5v-2H4v1H2V1z' fill='%23000000'/%3E%3Cpath d='M3 3h1v1h1v1h1v1h1v1h1v1h1v1H6v2h1v2H6v-2H5v-1H4v1H3V3z' fill='%23FFFFFF'/%3E%3C/svg%3E") 4 2, auto;
-      --cursor-hand: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Cpath d='M6 1h2v1h1v3h2v1h2v1h1v4h-1v2h-1v2H6v-1H5v-2H4v-2H3V9h2v1h1V1z' fill='%23000000'/%3E%3Cpath d='M7 2h1v5h1V6h1v1h1V7h1v1h1v3h-1v2h-1v1H6v-2H5v-2H4V9h1v1h2V2z' fill='%23FFFFFF'/%3E%3C/svg%3E") 12 2, pointer;
+    /* ============================================================
+       1. GLOBAL RESET & CRITICAL LAYOUT STABILITY
+       ============================================================ */
+    *, *::before, *::after {
+      box-sizing: border-box;
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; cursor: var(--cursor-arrow); }
-    body {
-      background-color: var(--bg-paper);
-      color: var(--ink-black);
-      font-family: 'Courier Prime', 'Noto Sans TC', monospace;
-      line-height: 1.6;
+    html, body {
+      margin: 0;
+      padding: 0;
       overflow-x: hidden;
+      width: 100%;
+    }
+
+    :root {
+      --bg-desktop: #E8E0D1;
+      --bg-window: #F6F2E9;
+      --bg-subwindow: #FAF7F0;
+      --bg-marquee: #EAE3D5;
+      --os-chrome: #D8D2C5;
+      --os-chrome-light: #EAE5DC;
+      --os-highlight: #FFFFFF;
+      --os-shadow: #7A7469;
+      --ink: #1E1C1A;
+      --ink-muted: #524C45;
+      --accent-red: #C9332B;
+      --phosphor-green: #4CD964;
+      --win95-blue: #000080;
+      --win95-blue-end: #1084D0;
+      --dither-shadow: repeating-conic-gradient(#1E1C1A 0% 25%, transparent 0% 50%) 0 0 / 4px 4px;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-desktop);
+      background-image: radial-gradient(rgba(30, 28, 26, 0.1) 1px, transparent 0);
+      background-size: 16px 16px;
+      color: var(--ink);
+      font-family: 'Courier Prime', monospace;
+      font-size: 14px;
+      line-height: 1.45;
+      min-height: 100vh;
       -webkit-font-smoothing: antialiased;
-      cursor: var(--cursor-arrow);
     }
-    a, button { color: inherit; text-decoration: none; cursor: var(--cursor-hand); }
-    .container { max-width: 960px; margin: 0 auto; padding: 0 32px; }
-    header { display: flex; justify-content: space-between; align-items: center; padding: 28px 0 32px; }
-    .brand { font-family: 'Caveat', cursive; font-size: 2.5rem; font-weight: 700; letter-spacing: -0.5px; }
-    nav { display: flex; gap: 28px; }
-    nav a { font-family: 'Caveat', cursive; font-size: 1.45rem; font-style: italic; position: relative; padding-bottom: 4px; transition: color 0.2s; }
-    nav a:hover { color: var(--accent-rust); }
-    nav a::after { content: ""; position: absolute; left: -3px; right: -2px; bottom: 1px; height: 2px; background: var(--ink-black); transform: rotate(-1.6deg); }
-    nav a:nth-child(2)::after { transform: rotate(1.2deg); left: -1px; right: -4px; }
-    .hero { padding: 18px 0 42px; }
-    .hero-text { font-family: 'Caveat', cursive; font-size: clamp(2.15rem, 4.6vw, 3.25rem); font-weight: 700; font-style: italic; line-height: 1.28; max-width: 780px; }
-    .highlight-wrap { position: relative; display: inline-block; color: var(--ink-black); padding: 0 8px; }
-    .highlight-oval { position: absolute; top: -8px; left: -10px; width: calc(100% + 20px); height: calc(100% + 18px); pointer-events: none; }
-    .pixel-bot-stage { display: inline-flex; align-items: center; vertical-align: middle; margin-left: 10px; margin-top: -18px; position: relative; }
-    .pixel-bot-svg { overflow: visible; }
-    .bot-head-group { transform-origin: 48px 34px; animation: popHead 2.4s steps(1, end) infinite; }
-    .bot-arm-left { transform-origin: 28px 54px; animation: popArmL 2.4s steps(1, end) infinite; }
-    .bot-arm-right { transform-origin: 68px 54px; animation: popArmR 2.4s steps(1, end) infinite; }
-    .bot-leg-left { animation: popLegL 2.4s steps(1, end) infinite; }
-    .bot-leg-right { animation: popLegR 2.4s steps(1, end) infinite; }
-    .music-note-1 { animation: noteFloat1 1.6s steps(1, end) infinite; }
-    .music-note-2 { animation: noteFloat2 1.6s steps(1, end) infinite 0.8s; }
-    @keyframes popHead {
-      0% { transform: translate(0, 0) rotate(-3deg); }
-      12.5% { transform: translate(1px, 1px) rotate(-6deg); }
-      25% { transform: translate(1px, 0) rotate(-2deg); }
-      37.5% { transform: translate(0, -1px) rotate(2deg); }
-      50% { transform: translate(-1px, 1px) rotate(5deg); }
-      62.5% { transform: translate(-1px, 0) rotate(7deg); }
-      75% { transform: translate(0, 1px) rotate(3deg); }
-      87.5% { transform: translate(0, -1px) rotate(-2deg); }
+
+    a, button {
+      color: inherit;
+      text-decoration: none;
+      cursor: pointer;
     }
-    @keyframes popArmL {
-      0% { transform: rotate(0deg); }
-      12.5% { transform: rotate(-12deg); }
-      25% { transform: rotate(4deg); }
-      37.5% { transform: rotate(16deg); }
-      50% { transform: rotate(24deg); }
-      62.5% { transform: rotate(14deg); }
-      75% { transform: rotate(-8deg); }
-      87.5% { transform: rotate(0deg); }
+
+    h1, h2, h3, p, ul {
+      margin: 0;
+      padding: 0;
     }
-    @keyframes popArmR {
-      0% { transform: rotate(0deg); }
-      12.5% { transform: rotate(10deg); }
-      25% { transform: rotate(-4deg); }
-      37.5% { transform: rotate(-16deg); }
-      50% { transform: rotate(-22deg); }
-      62.5% { transform: rotate(-12deg); }
-      75% { transform: rotate(8deg); }
-      87.5% { transform: rotate(-4deg); }
+
+    /* High-Contrast 1-Bit Monochrome Mode (Exempts Video Iframes & Natural Media) */
+    body.mode-1bit {
+      filter: grayscale(100%) contrast(155%);
     }
-    @keyframes popLegL { 0%, 25%, 50%, 75% { transform: translateY(0); } 62.5%, 87.5% { transform: translateY(-3px); } }
-    @keyframes popLegR { 0%, 25%, 50%, 75% { transform: translateY(-3px); } 12.5%, 37.5% { transform: translateY(0); } }
-    @keyframes noteFloat1 { 0% { transform: translate(0, 0); opacity: 1; } 33% { transform: translate(-2px, -3px); opacity: 1; } 66% { transform: translate(1px, -5px); opacity: 0.85; } 100% { transform: translate(0, 0); opacity: 1; } }
-    @keyframes noteFloat2 { 0% { transform: translate(0, 1px); opacity: 0.85; } 33% { transform: translate(2px, -2px); opacity: 1; } 66% { transform: translate(0, -4px); opacity: 1; } 100% { transform: translate(0, 1px); opacity: 0.85; } }
-    .hero-cta { display: inline-block; margin-top: 28px; font-family: 'Caveat', cursive; font-size: 1.55rem; font-weight: 700; font-style: italic; color: var(--accent-rust); transition: transform 0.2s; }
-    .hero-cta:hover { transform: translateY(3px); }
-    .marquee-bar { background-color: var(--bg-marquee); border-top: 3px double var(--line-color); border-bottom: 3px double var(--line-color); padding: 11px 0; margin: 0; overflow: hidden; display: flex; font-family: 'Courier Prime', monospace; font-size: 0.82rem; font-weight: 700; letter-spacing: 2px; color: var(--ink-muted); }
-    .marquee-track { display: flex; flex-shrink: 0; white-space: nowrap; animation: marqueeSeamless 28s linear infinite; }
-    .marquee-track span { padding-right: 24px; }
-    .marquee-bar:hover .marquee-track { animation-play-state: paused; }
-    @keyframes marqueeSeamless { 0% { transform: translateX(0); } 100% { transform: translateX(-100%); } }
-    .full-bleed-work { position: relative; padding: 56px 0 64px; }
-    .full-bleed-work::before { content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 100vw; transform: translateX(-50%); background-color: var(--bg-work); border-bottom: 1px solid var(--line-color); z-index: -1; }
-    .full-bleed-find { position: relative; margin-top: 32px; }
-    .full-bleed-find::before { content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 100vw; transform: translateX(-50%); background-color: var(--bg-find); border-top: 1px solid var(--line-color); z-index: -1; }
-    .section-title { display: inline-block; font-family: 'Caveat', cursive; font-size: 2.05rem; font-weight: 700; font-style: italic; position: relative; margin-bottom: 24px; }
-    .section-title::before { content: ""; position: absolute; left: -5px; right: -3px; bottom: 1px; height: 2px; background: var(--ink-black); transform: rotate(-1.5deg); }
-    .section-title::after { content: ""; position: absolute; left: -2px; right: -7px; bottom: -3px; height: 1.5px; background: var(--ink-black); transform: rotate(0.9deg); }
-    .work-list { border-top: 1px solid var(--line-color); }
-    .work-item { padding: 28px 0; border-bottom: 1px solid var(--line-color); }
-    .work-content { width: 100%; }
-    .work-header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 14px; margin-bottom: 4px; }
-    .work-name { font-family: 'Caveat', cursive; font-size: 2.6rem; font-weight: 700; line-height: 1.1; }
-    .work-badge { font-family: 'Caveat', cursive; font-size: 1.45rem; font-weight: 700; font-style: italic; color: var(--accent-rust); }
-    .play-btn { background: none; border: none; display: inline-flex; align-items: center; gap: 6px; font-family: 'Caveat', cursive; font-size: 1.42rem; font-weight: 700; font-style: italic; color: var(--accent-rust); padding: 2px 6px; transition: transform 0.15s; }
-    .dashed-arrow { width: 24px; height: 14px; display: inline-block; transition: transform 0.2s ease; }
-    .play-btn:hover { text-decoration: underline; }
-    .play-btn:hover .dashed-arrow { transform: translateX(-5px); }
-    .work-desc { font-family: 'Caveat', cursive; font-size: 1.32rem; font-style: italic; color: var(--ink-muted); }
-    .inline-player-wrap { display: none; margin-top: 18px; max-width: 720px; background: #141312; border: 2px solid var(--ink-black); box-shadow: 6px 6px 0px rgba(30, 28, 26, 0.12); }
-    .inline-player-wrap.open { display: block; animation: fadeSlideDown 0.25s ease-out; }
-    @keyframes fadeSlideDown { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: translateY(0); } }
-    .player-ratio { position: relative; padding-bottom: 56.25%; height: 0; background: #000; }
-    .player-ratio.linkedin-mode { padding-bottom: 68%; min-height: 420px; background: #fff; }
-    .player-ratio iframe, .player-ratio video { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; z-index: 2; }
-    .player-fallback-bar { background: #EAE3D5; border-top: 1px solid var(--line-color); padding: 8px 14px; font-size: 0.78rem; color: var(--ink-muted); display: flex; justify-content: space-between; align-items: center; gap: 12px; }
-    .player-fallback-bar a { color: var(--accent-rust); font-weight: 700; text-decoration: underline; }
-    .split-section { display: grid; grid-template-columns: 200px 1fr; gap: 48px; padding: 72px 0 40px; align-items: start; }
-    .taped-photo-wrap { position: relative; width: 155px; margin-top: 12px; }
-    .washi-tape { position: absolute; top: -12px; left: 50%; transform: translateX(-50%) rotate(-3deg); width: 78px; height: 22px; background: rgba(226, 216, 190, 0.82); border-left: 2px dashed rgba(180, 168, 140, 0.5); border-right: 2px dashed rgba(180, 168, 140, 0.5); box-shadow: 0 1px 3px rgba(0,0,0,0.08); z-index: 3; }
-    .taped-photo { width: 100%; display: block; border: 4px solid #FFFDF9; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12); background: #E5DFD3; }
-    .photo-frame-vintage { position: relative; border: 4px solid #FFFDF9; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12); background: #E5DFD3; overflow: hidden; }
-    .photo-frame-vintage img { width: 100%; display: block; aspect-ratio: 3/4; object-fit: cover; filter: grayscale(0.68) sepia(0.16) contrast(0.92) brightness(1.03); }
-    .photo-frame-vintage::after { content: ""; position: absolute; inset: 0; background: rgba(245, 240, 230, 0.14); mix-blend-mode: multiply; pointer-events: none; }
-    .tilt-left { transform: rotate(-2.2deg); }
-    .tilt-right { transform: rotate(1.8deg); }
-    .photo-caption { margin-top: 12px; font-family: 'Caveat', cursive; font-size: 1.2rem; font-style: italic; color: var(--ink-muted); text-align: center; }
-    .now-title { font-family: 'Caveat', cursive; font-size: 2.55rem; font-weight: 700; margin-bottom: 16px; line-height: 1.2; }
-    .now-body p { font-family: 'Caveat', cursive; font-size: 1.48rem; font-style: italic; line-height: 1.45; margin-bottom: 16px; max-width: 540px; }
-    .construction-badge { display: inline-block; margin-top: 8px; padding: 6px; border: 2px solid var(--ink-black); background: repeating-linear-gradient(-45deg, #F2C94C, #F2C94C 8px, #22201E 8px, #22201E 16px); transform: rotate(-0.8deg); }
-    .construction-inner { background: var(--bg-paper); border: 1.5px solid var(--ink-black); padding: 4px 14px; font-family: 'Courier Prime', monospace; font-size: 0.72rem; font-weight: 700; letter-spacing: 2px; }
-    .find-bio-small { font-family: 'Caveat', cursive; font-size: 1.45rem; font-style: italic; color: var(--ink-black); margin-top: 42px; margin-bottom: 6px; }
-    .find-partner { font-family: 'Caveat', cursive; font-size: 1.42rem; font-style: italic; color: var(--ink-black); margin-bottom: 24px; }
-    .find-links-row { display: flex; flex-wrap: wrap; gap: 22px; align-items: center; }
-    .find-link-sub { display: inline-block; font-family: 'Caveat', cursive; font-size: 1.45rem; font-weight: 700; font-style: italic; color: var(--ink-muted); border-bottom: 1px dashed var(--ink-muted); transition: color 0.2s, border-color 0.2s; }
-    .find-link-sub:hover { color: var(--accent-rust); border-color: var(--accent-rust); }
-    footer { margin-top: 64px; padding-bottom: 56px; }
-    .footer-line { border-top: 1px solid var(--line-color); padding-top: 24px; text-align: right; font-family: 'Caveat', cursive; font-size: 1.25rem; font-style: italic; color: var(--ink-muted); }
-    .retro-bar { margin-top: 32px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 24px; font-size: 0.8rem; color: var(--ink-muted); }
-    .counter-group { display: inline-flex; align-items: center; gap: 8px; }
-    .odometer { display: inline-flex; gap: 2px; background: #111; padding: 2px; border: 1px solid #555; cursor: var(--cursor-hand); user-select: none; transition: transform 0.05s; }
-    .odometer.glitching { border-color: #D92B2B; transform: translate(-1px, 1px); }
-    .digit { background: linear-gradient(180deg, #1a1a1a 0%, #333 50%, #111 100%); color: #EAEAEA; font-family: 'Courier Prime', monospace; font-weight: 700; font-size: 0.85rem; padding: 1px 5px; border: 1px solid #000; min-width: 19px; text-align: center; display: inline-block; }
-    .odometer.glitching .digit { color: #63E689; text-shadow: 1px 0 #D92B2B, -1px 0 #38BDF8; background: #0d1a12; }
-    .html-badge { background: #D4D0C8; color: #222; border-top: 2px solid #FFFFFF; border-left: 2px solid #FFFFFF; border-right: 2px solid #808080; border-bottom: 2px solid #808080; padding: 4px 14px; text-align: center; line-height: 1.15; font-family: 'Courier Prime', monospace; }
-    .html-badge span { display: block; font-size: 0.58rem; letter-spacing: 1px; }
-    .html-badge strong { display: block; font-size: 0.95rem; letter-spacing: 2px; }
-    @media (max-width: 680px) {
-      .split-section { grid-template-columns: 1fr; gap: 24px; }
-      .work-name { font-size: 2.1rem; }
-      .player-ratio.linkedin-mode { min-height: 320px; }
+
+    body.mode-1bit .player-video-wrap,
+    body.mode-1bit .player-video-wrap iframe,
+    body.mode-1bit .player-video-wrap video,
+    body.mode-1bit .polaroid-photo-wrap img {
+      filter: none !important;
+    }
+
+    /* Optional CRT Scanlines Overlay (pointer-events: none, below video player z-index) */
+    .scanlines-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 50;
+      background: repeating-linear-gradient(
+        180deg,
+        rgba(0, 0, 0, 0) 0px,
+        rgba(0, 0, 0, 0) 2px,
+        rgba(0, 0, 0, 0.08) 2px,
+        rgba(0, 0, 0, 0.08) 4px
+      );
+    }
+
+    body.show-scanlines .scanlines-overlay {
+      display: block;
+    }
+
+    /* ============================================================
+       2. TOP SYSTEM MENU BAR (STICKY, 28px)
+       ============================================================ */
+    .system-menubar {
+      position: sticky;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 28px;
+      background-color: var(--bg-window);
+      border-bottom: 1.5px solid var(--ink);
+      padding: 0 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      z-index: 1000;
+      user-select: none;
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+
+    .menubar-left,
+    .menubar-right {
+      display: flex;
+      align-items: center;
+      height: 100%;
+      min-width: 0;
+    }
+
+    .menubar-left {
+      gap: 2px;
+    }
+
+    .menubar-right {
+      gap: 10px;
+      font-size: 11.5px;
+      flex-shrink: 0;
+    }
+
+    .menubar-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding-right: 10px;
+      margin-right: 4px;
+      border-right: 1px solid rgba(30, 28, 26, 0.35);
+      white-space: nowrap;
+    }
+
+    .menubar-btn {
+      background: none;
+      border: none;
+      font-family: 'Courier Prime', monospace;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink);
+      height: 100%;
+      padding: 0 8px;
+      display: inline-flex;
+      align-items: center;
+      white-space: nowrap;
+    }
+
+    .menubar-btn:hover,
+    .menubar-btn.active {
+      background-color: var(--ink);
+      color: var(--bg-window);
+    }
+
+    .menubar-res {
+      padding: 1px 6px;
+      border: 1px solid var(--ink);
+      background-color: var(--bg-marquee);
+      font-size: 10.5px;
+      line-height: 1.2;
+      white-space: nowrap;
+    }
+
+    /* ============================================================
+       3. DESKTOP STAGE LAYOUT (FLUID, ZERO OVERFLOW)
+       ============================================================ */
+    .desktop-stage {
+      max-width: 960px;
+      width: 100%;
+      margin: 20px auto 40px;
+      padding: 0 16px;
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+    }
+
+    /* Left Sidebar: 4 Crisp 1-Bit Desktop Icons */
+    .desktop-sidebar {
+      width: 72px;
+      flex-shrink: 0;
+      min-width: 0;
+      position: sticky;
+      top: 44px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      align-items: center;
+      z-index: 20;
+    }
+
+    .desktop-icon-btn {
+      background: none;
+      border: none;
+      padding: 2px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      min-width: 0;
+      width: 100%;
+    }
+
+    .desktop-icon-btn svg {
+      width: 34px;
+      height: 34px;
+      display: block;
+      image-rendering: pixelated;
+    }
+
+    .desktop-icon-btn:active svg {
+      transform: translateY(1px);
+    }
+
+    .desktop-icon-label {
+      font-family: 'Courier Prime', monospace;
+      font-size: 11px;
+      font-weight: 700;
+      line-height: 1.2;
+      padding: 1px 5px;
+      color: var(--ink);
+      background-color: rgba(232, 224, 209, 0.92);
+      white-space: nowrap;
+    }
+
+    .desktop-icon-btn:hover .desktop-icon-label,
+    .desktop-icon-btn.selected .desktop-icon-label {
+      background-color: var(--ink);
+      color: var(--bg-window);
+    }
+
+    /* Main Window Wrapper */
+    .main-window-wrap {
+      position: relative;
+      flex: 1;
+      min-width: 0;
+      width: 100%;
+      max-width: 860px;
+      scroll-margin-top: 44px;
+    }
+
+    .main-window-wrap::after {
+      content: "";
+      position: absolute;
+      top: 6px;
+      left: 6px;
+      right: -6px;
+      bottom: -6px;
+      background: var(--dither-shadow);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .main-window {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      background-color: var(--bg-window);
+      border: 2px solid var(--ink);
+    }
+
+    /* Classic Mac OS Horizontal Pinstripe Title Bar */
+    .mac-titlebar {
+      height: 24px;
+      background-color: var(--os-chrome);
+      border-bottom: 1.5px solid var(--ink);
+      border-top: 1px solid var(--os-highlight);
+      padding: 0 7px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      user-select: none;
+    }
+
+    .mac-close-box {
+      width: 12px;
+      height: 12px;
+      flex-shrink: 0;
+      background-color: var(--os-chrome-light);
+      border-top: 1.5px solid var(--os-highlight);
+      border-left: 1.5px solid var(--os-highlight);
+      border-right: 1.5px solid var(--ink);
+      border-bottom: 1.5px solid var(--ink);
+    }
+
+    .mac-stripes {
+      flex: 1;
+      min-width: 8px;
+      height: 11px;
+      background: repeating-linear-gradient(
+        180deg,
+        var(--ink) 0px,
+        var(--ink) 1px,
+        transparent 1px,
+        transparent 3px
+      );
+      opacity: 0.72;
+    }
+
+    .mac-title-box {
+      font-family: 'Courier Prime', monospace;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      color: var(--ink);
+      background-color: var(--os-chrome);
+      padding: 0 6px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* ============================================================
+       4. HERO SECTION (#portfolio) — COMPACT ABOVE THE FOLD
+       ============================================================ */
+    .hero-section {
+      padding: 14px 20px 16px;
+      background-color: var(--bg-window);
+    }
+
+    .hero-header-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px dashed rgba(30, 28, 26, 0.28);
+    }
+
+    /* Handwritten Signature (ONLY use of Caveat) */
+    .hero-signature {
+      font-family: 'Caveat', cursive;
+      font-size: 36px;
+      font-weight: 700;
+      line-height: 0.95;
+      color: var(--ink);
+      min-width: 0;
+    }
+
+    /* Low-Contrast 1-Bit Warm Paper Visitor Stamp */
+    .visitor-stamp {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: 1.5px solid var(--ink);
+      background-color: var(--bg-window);
+      padding: 4px 10px;
+      font-family: 'Courier Prime', monospace;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      cursor: pointer;
+      user-select: none;
+      flex-shrink: 0;
+    }
+
+    .visitor-stamp:hover {
+      background-color: var(--bg-subwindow);
+      color: var(--ink);
+    }
+
+    .visitor-num {
+      font-family: 'VT323', monospace;
+      font-size: 19px;
+      line-height: 0.9;
+      letter-spacing: 1px;
+      color: var(--ink);
+    }
+
+    .visitor-stamp.glitching .visitor-num {
+      color: var(--accent-red);
+    }
+
+    /* Hero Two-Column Body */
+    .hero-body-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 156px;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .hero-copy-col {
+      min-width: 0;
+    }
+
+    .hero-heading {
+      font-family: 'Courier Prime', monospace;
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+
+    .hero-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      font-family: 'Courier Prime', monospace;
+      font-size: 14.5px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      color: var(--ink);
+    }
+
+    .hero-focal-line {
+      margin-top: 12px;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-family: 'Courier Prime', monospace;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    /* Crisp 1-Bit Red Pixel Chamfered Badge + Inline SVG Sparkles */
+    .ai-badge-container {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      max-width: 100%;
+      padding-right: 16px;
+    }
+
+    .ai-pixel-badge {
+      position: relative;
+      display: inline-block;
+      padding: 2px 10px 1px;
+      font-family: 'VT323', monospace;
+      font-size: 24px;
+      letter-spacing: 1.5px;
+      line-height: 1.05;
+      color: var(--accent-red);
+      background-color: var(--bg-window);
+      white-space: nowrap;
+      box-shadow:
+        0 -2px 0 0 var(--accent-red),
+        0 2px 0 0 var(--accent-red),
+        -2px 0 0 0 var(--accent-red),
+        2px 0 0 0 var(--accent-red);
+    }
+
+    .ai-pixel-badge::before,
+    .ai-pixel-badge::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+
+    .ai-pixel-badge::before {
+      background:
+        linear-gradient(var(--accent-red), var(--accent-red)) top left / 2px 2px no-repeat,
+        linear-gradient(var(--accent-red), var(--accent-red)) bottom right / 2px 2px no-repeat;
+    }
+
+    .ai-pixel-badge::after {
+      background:
+        linear-gradient(var(--accent-red), var(--accent-red)) top right / 2px 2px no-repeat,
+        linear-gradient(var(--accent-red), var(--accent-red)) bottom left / 2px 2px no-repeat;
+    }
+
+    .ai-sparkles-svg {
+      position: absolute;
+      top: -8px;
+      right: -2px;
+      width: 18px;
+      height: 22px;
+      image-rendering: pixelated;
+      pointer-events: none;
+    }
+
+    /* Right Column: Classic 8-Bit Dancing CRT Computer Robot */
+    .hero-bot-col {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+    }
+
+    .crt-robot-svg {
+      width: 136px;
+      height: 136px;
+      display: block;
+      image-rendering: pixelated;
+      overflow: visible;
+    }
+
+    .bot-bob { animation: botBob 0.8s steps(2, end) infinite; }
+    .bot-foot-l { animation: footL 0.8s steps(2, end) infinite; }
+    .bot-foot-r { animation: footR 0.8s steps(2, end) infinite; }
+    .bot-arm-l { animation: armL 0.8s steps(2, end) infinite; }
+    .bot-arm-r { animation: armR 0.8s steps(2, end) infinite; }
+    .bot-blink { animation: blink 3.6s steps(1, end) infinite; }
+    .bot-note-a { animation: noteA 1.6s steps(4, end) infinite; }
+    .bot-note-b { animation: noteB 1.6s steps(4, end) infinite; }
+
+    @keyframes botBob { 0% { transform: translateY(0); } 50% { transform: translateY(-1px); } }
+    @keyframes footL { 0% { transform: translateY(0); } 50% { transform: translateY(-1.5px); } }
+    @keyframes footR { 0% { transform: translateY(-1.5px); } 50% { transform: translateY(0); } }
+    @keyframes armL { 0% { transform: translateY(0); } 50% { transform: translateY(-1.5px); } }
+    @keyframes armR { 0% { transform: translateY(-1.5px); } 50% { transform: translateY(0); } }
+    @keyframes blink { 0%, 92%, 100% { opacity: 1; } 94%, 98% { opacity: 0.15; } }
+    @keyframes noteA { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2px); } }
+    @keyframes noteB { 0%, 100% { transform: translateY(-1.5px); } 50% { transform: translateY(1px); } }
+
+    .ready-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      color: var(--ink);
+    }
+
+    .green-dot {
+      width: 7px;
+      height: 7px;
+      background-color: var(--phosphor-green);
+      border: 1px solid var(--ink);
+      flex-shrink: 0;
+    }
+
+    /* ============================================================
+       5. SEAMLESS MARQUEE STRIP (STRICTLY CONTAINED)
+       ============================================================ */
+    .marquee-strip {
+      width: 100%;
+      overflow: hidden;
+      border-top: 1.5px solid var(--ink);
+      border-bottom: 1.5px solid var(--ink);
+      background-color: var(--bg-marquee);
+      padding: 5px 0;
+      user-select: none;
+    }
+
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeLoop 26s linear infinite;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      color: var(--ink-muted);
+    }
+
+    .marquee-track:hover {
+      animation-play-state: paused;
+    }
+
+    .marquee-track span {
+      white-space: nowrap;
+      padding-right: 16px;
+    }
+
+    @keyframes marqueeLoop {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* ============================================================
+       6. SHARED SUB-WINDOW SHELL (1-BIT DITHERED SHADOW)
+       ============================================================ */
+    .window-body-pad {
+      padding: 18px 20px 24px;
+    }
+
+    .subwindow-wrap {
+      position: relative;
+      min-width: 0;
+      scroll-margin-top: 40px;
+    }
+
+    .subwindow-wrap::after {
+      content: "";
+      position: absolute;
+      top: 5px;
+      left: 5px;
+      right: -5px;
+      bottom: -5px;
+      background: var(--dither-shadow);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .subwindow {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      background-color: var(--bg-subwindow);
+      border: 1.5px solid var(--ink);
+    }
+
+    .subwindow .mac-titlebar {
+      height: 22px;
+    }
+
+    .subwindow .mac-close-box {
+      width: 11px;
+      height: 11px;
+    }
+
+    .subwindow .mac-stripes {
+      height: 9px;
+    }
+
+    /* ============================================================
+       7. WORK SUB-WINDOW (#work) & INLINE 16:9 PLAYER.EXE
+       ============================================================ */
+    .work-list {
+      padding: 8px 16px 12px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .work-item {
+      padding: 10px 0;
+      border-bottom: 1px dashed rgba(30, 28, 26, 0.3);
+      min-width: 0;
+    }
+
+    .work-item:last-child {
+      border-bottom: none;
+    }
+
+    .work-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      cursor: pointer;
+    }
+
+    .work-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 6px;
+      min-width: 0;
+      flex: 1;
+    }
+
+    .work-client {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .work-subtitle {
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .work-toggle-btn {
+      background: none;
+      border: 1.5px solid transparent;
+      padding: 2px 7px;
+      font-family: 'Courier Prime', monospace;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--ink);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .work-row:hover .work-toggle-btn,
+    .work-toggle-btn.playing {
+      background-color: var(--ink);
+      color: var(--bg-window);
+    }
+
+    /* Inline Player Container */
+    .player-slot {
+      display: none;
+      margin-top: 10px;
+      position: relative;
+      z-index: 60; /* Sits above CRT scanlines overlay so video stays 100% crisp */
+    }
+
+    .player-slot.open {
+      display: block;
+    }
+
+    .player-exe-frame {
+      background-color: var(--os-chrome);
+      border: 2px solid var(--ink);
+      padding: 3px;
+    }
+
+    .player-exe-bar {
+      background: linear-gradient(90deg, var(--win95-blue), var(--win95-blue-end));
+      color: #FFFFFF;
+      padding: 3px 6px;
+      margin-bottom: 3px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 11.5px;
+      font-weight: 700;
+      user-select: none;
+    }
+
+    .player-exe-title {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .player-x-btn {
+      background-color: var(--os-chrome-light);
+      color: var(--ink);
+      border-top: 1.5px solid var(--os-highlight);
+      border-left: 1.5px solid var(--os-highlight);
+      border-right: 1.5px solid var(--ink);
+      border-bottom: 1.5px solid var(--ink);
+      width: 16px;
+      height: 16px;
+      font-family: 'Courier Prime', monospace;
+      font-size: 12px;
+      font-weight: 700;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    /* Rock-Solid 16:9 Unfiltered Video Viewport */
+    .player-video-wrap {
+      position: relative;
+      width: 100%;
+      padding-top: 56.25%;
+      background-color: #000000;
+      overflow: hidden;
+      border: 1.5px solid var(--ink);
+    }
+
+    .player-video-wrap iframe,
+    .player-video-wrap video {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
+    /* Compact Retro Control Bar */
+    .player-controls {
+      margin-top: 4px;
+      padding: 2px 2px 1px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .player-btn-group {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 5px;
+      min-width: 0;
+    }
+
+    .retro-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--os-chrome-light);
+      color: var(--ink);
+      border-top: 1.5px solid var(--os-highlight);
+      border-left: 1.5px solid var(--os-highlight);
+      border-right: 1.5px solid var(--ink);
+      border-bottom: 1.5px solid var(--ink);
+      padding: 3px 8px;
+      font-family: 'Courier Prime', monospace;
+      font-size: 11px;
+      font-weight: 700;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+
+    .retro-btn:hover {
+      background-color: var(--bg-window);
+    }
+
+    .retro-btn:active {
+      border-top-color: var(--ink);
+      border-left-color: var(--ink);
+      border-right-color: var(--os-highlight);
+      border-bottom-color: var(--os-highlight);
+    }
+
+    .hidden-input {
+      display: none;
+    }
+
+    /* ============================================================
+       8. BOTTOM TWO-COLUMN SUB-WINDOWS (#now & #contact)
+       ============================================================ */
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 20px;
+      align-items: stretch;
+      margin-top: 22px;
+    }
+
+    .bottom-card-wrap {
+      display: flex;
+      min-width: 0;
+    }
+
+    .bottom-card {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      min-width: 0;
+    }
+
+    .bottom-card-body {
+      flex: 1;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .card-top-content {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    /* Polaroid Frame with Masking Tape */
+    .polaroid-header-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .polaroid-frame {
+      position: relative;
+      width: 84px;
+      flex-shrink: 0;
+      background-color: #FFFFFF;
+      border: 1.5px solid var(--ink);
+      padding: 5px 5px 6px;
+      box-shadow: 2px 2px 0 rgba(30, 28, 26, 0.25);
+      transform: rotate(-1.5deg);
+      cursor: pointer;
+    }
+
+    .polaroid-frame.tilt-right {
+      transform: rotate(1.5deg);
+    }
+
+    .polaroid-tape {
+      position: absolute;
+      top: -7px;
+      left: 50%;
+      transform: translateX(-50%) rotate(2deg);
+      width: 34px;
+      height: 10px;
+      background-color: rgba(227, 216, 184, 0.92);
+      border-left: 1px dashed rgba(120, 108, 84, 0.65);
+      border-right: 1px dashed rgba(120, 108, 84, 0.65);
+      z-index: 3;
+      pointer-events: none;
+    }
+
+    .polaroid-photo-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      background-color: #EFE7D6;
+      border: 1px solid rgba(30, 28, 26, 0.35);
+      overflow: hidden;
+    }
+
+    .polaroid-photo-wrap svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .polaroid-photo-wrap img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: none;
+      z-index: 2;
+    }
+
+    .polaroid-photo-wrap img.loaded {
+      display: block;
+    }
+
+    .polaroid-hover-hint {
+      position: absolute;
+      inset: 0;
+      background-color: rgba(30, 28, 26, 0.72);
+      color: var(--bg-window);
+      font-size: 9px;
+      font-weight: 700;
+      line-height: 1.2;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 4px;
+      opacity: 0;
+      transition: opacity 0.15s ease;
+      z-index: 4;
+    }
+
+    .polaroid-frame:hover .polaroid-hover-hint {
+      opacity: 1;
+    }
+
+    .polaroid-caption {
+      margin-top: 4px;
+      text-align: center;
+      font-size: 9.5px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .card-title-block {
+      min-width: 0;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .card-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.25;
+    }
+
+    .card-role {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.35;
+    }
+
+    .card-credit {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      line-height: 1.35;
+    }
+
+    .card-description {
+      font-size: 13px;
+      line-height: 1.5;
+      color: var(--ink);
+    }
+
+    /* Classic Yellow-and-Black Hazard Stripe UNDER CONSTRUCTION Badge */
+    .hazard-badge {
+      padding: 4px 6px;
+      border: 1.5px solid var(--ink);
+      background: repeating-linear-gradient(
+        -45deg,
+        #E8B931 0px,
+        #E8B931 6px,
+        #1E1C1A 6px,
+        #1E1C1A 12px
+      );
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hazard-badge-label {
+      background-color: var(--bg-window);
+      color: var(--ink);
+      border: 1px solid var(--ink);
+      padding: 2px 10px;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      white-space: nowrap;
+    }
+
+    /* Contact Bottom Status & Buttons */
+    .contact-footer-block {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .status-line {
+      padding-top: 8px;
+      border-top: 1px dashed rgba(30, 28, 26, 0.35);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: var(--ink-muted);
+    }
+
+    .contact-btn-row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 2px;
+    }
+
+    .contact-action-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 5px 14px;
+      background-color: var(--bg-window);
+      color: var(--ink);
+      border: 1.5px solid var(--ink);
+      box-shadow: 2px 2px 0 var(--ink);
+      font-family: 'Courier Prime', monospace;
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+
+    .contact-action-btn:hover {
+      background-color: var(--ink);
+      color: var(--bg-window);
+    }
+
+    .contact-action-btn:active {
+      transform: translate(1px, 1px);
+      box-shadow: 1px 1px 0 var(--ink);
+    }
+
+    /* ============================================================
+       9. MAIN WINDOW FOOTER BAR & CLASSIC MAC ABOUT MODAL
+       ============================================================ */
+    .window-footer {
+      background-color: var(--bg-marquee);
+      border-top: 1.5px solid var(--ink);
+      padding: 7px 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+    }
+
+    .mac-modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 1200;
+      background-color: rgba(30, 28, 26, 0.35);
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .mac-modal-backdrop.open {
+      display: flex;
+    }
+
+    .mac-modal {
+      width: 100%;
+      max-width: 360px;
+      background-color: var(--os-chrome);
+      border: 2px solid var(--ink);
+      box-shadow: 6px 6px 0 rgba(30, 28, 26, 0.45);
+    }
+
+    .mac-modal-body {
+      padding: 16px 18px;
+      background-color: var(--bg-window);
+      font-size: 13px;
+      line-height: 1.55;
+    }
+
+    .mac-modal-footer {
+      padding: 8px 16px;
+      background-color: var(--os-chrome);
+      border-top: 1px solid var(--os-shadow);
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    /* Non-Blocking Retro Toast */
+    .retro-toast {
+      position: fixed;
+      bottom: 18px;
+      right: 18px;
+      z-index: 1300;
+      background-color: var(--bg-window);
+      color: var(--ink);
+      border: 2px solid var(--ink);
+      box-shadow: 4px 4px 0 var(--ink);
+      padding: 7px 13px;
+      font-size: 12px;
+      font-weight: 700;
+      opacity: 0;
+      transform: translateY(8px);
+      pointer-events: none;
+      transition: opacity 0.15s ease, transform 0.15s ease;
+    }
+
+    .retro-toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ============================================================
+       10. RESPONSIVE BREAKPOINTS (375px TO 1440px, ZERO OVERFLOW)
+       ============================================================ */
+    @media (max-width: 820px) {
+      .desktop-stage {
+        flex-direction: column;
+        align-items: stretch;
+        margin: 14px auto 32px;
+        gap: 14px;
+      }
+
+      .desktop-sidebar {
+        position: static;
+        flex-direction: row;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 14px;
+      }
+
+      .desktop-icon-btn {
+        width: auto;
+        min-width: 60px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .hero-section {
+        padding: 14px 14px 16px;
+      }
+
+      .hero-body-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+
+      .hero-bot-col {
+        justify-self: center;
+      }
+
+      .window-body-pad {
+        padding: 14px 14px 20px;
+      }
+
+      .bottom-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+
+      .menubar-res {
+        display: none;
+      }
     }
   </style>
 </head>
 <body>
 
-  <div class="container">
-    <header>
-      <a href="#" class="brand">Chia Liang</a>
-      <nav>
-        <a href="#work">work</a>
-        <a href="#now">now</a>
-        <a href="#find-me">find me</a>
-      </nav>
-    </header>
+  <!-- Optional CRT Scanlines Overlay -->
+  <div class="scanlines-overlay" aria-hidden="true"></div>
 
-    <section class="hero">
-      <h1 class="hero-text">
-        I write and produce<br>
-        streaming series, social videos,<br>
-        commercials, and music<br>
-        with 
-        <span class="highlight-wrap">
-          state-of-the-art AI
-          <svg class="highlight-oval" viewBox="0 0 320 70" fill="none" preserveAspectRatio="none">
-            <path d="M12,38 C10,14 95,4 175,6 C265,8 312,20 310,38 C308,56 235,65 150,63 C60,61 6,50 18,30" 
-                  stroke="#D92B2B" stroke-width="2.4" stroke-linecap="round"/>
-          </svg>
-        </span>.
-        <span class="pixel-bot-stage" aria-hidden="true">
-          <svg class="pixel-bot-svg" width="84" height="76" viewBox="0 0 96 86" fill="none">
-            <g class="music-note-1">
-              <path d="M11 26V13H16V17" stroke="#9E3B16" stroke-width="2.4" stroke-linecap="square"/>
-              <rect x="6" y="23" width="6" height="5" fill="#9E3B16"/>
-            </g>
-            <g class="music-note-2">
-              <path d="M77 23V12H89V21" stroke="#9E3B16" stroke-width="2.4" stroke-linecap="square"/>
-              <rect x="72" y="20" width="6" height="5" fill="#9E3B16"/>
-              <rect x="84" y="18" width="6" height="5" fill="#9E3B16"/>
-            </g>
-            <g class="bot-head-group">
-              <line x1="47" y1="18" x2="39" y2="11" stroke="#22201E" stroke-width="2.5" stroke-linecap="round"/>
-              <line x1="49" y1="18" x2="57" y2="11" stroke="#22201E" stroke-width="2.5" stroke-linecap="round"/>
-              <rect x="34" y="6" width="7" height="7" fill="#E8531E" stroke="#22201E" stroke-width="2.2"/>
-              <rect x="55" y="6" width="7" height="7" fill="#E8531E" stroke="#22201E" stroke-width="2.2"/>
-              <rect x="25" y="18" width="46" height="33" rx="5" fill="#EFE7D6" stroke="#22201E" stroke-width="3.2"/>
-              <rect x="30" y="23" width="36" height="21" rx="2" fill="#183326"/>
-              <line x1="33" y1="26" x2="40" y2="26" stroke="#63E689" stroke-width="2.2" stroke-linecap="round"/>
-              <rect x="36" y="30" width="4.5" height="3.5" rx="0.8" fill="#63E689"/>
-              <rect x="53" y="30" width="4.5" height="3.5" rx="0.8" fill="#63E689"/>
-              <path d="M41.5 36.5Q47 41.5 52.5 36.5" stroke="#63E689" stroke-width="2.8" stroke-linecap="round" fill="none"/>
-              <circle cx="60" cy="47.5" r="1.6" fill="#D9381E"/>
-              <circle cx="64.5" cy="47.5" r="1.6" fill="#22201E"/>
-            </g>
-            <g class="bot-arm-left">
-              <polyline points="29,54 29,63 21,63" stroke="#22201E" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
-              <rect x="13" y="59" width="8" height="8" rx="1" fill="#E8531E" stroke="#22201E" stroke-width="2.4"/>
-            </g>
-            <g class="bot-arm-right">
-              <polyline points="67,56 74,52 72,44" stroke="#22201E" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
-            </g>
-            <g>
-              <rect x="32" y="51" width="32" height="17" rx="3" fill="#D5CCB8" stroke="#22201E" stroke-width="3.2"/>
-              <circle cx="39" cy="59.5" r="2.7" fill="#E8531E" stroke="#22201E" stroke-width="1.8"/>
-              <circle cx="45.5" cy="59.5" r="2.7" fill="#F2C94C" stroke="#22201E" stroke-width="1.8"/>
-              <line x1="49" y1="59.5" x2="60" y2="59.5" stroke="#22201E" stroke-width="2.6" stroke-linecap="round"/>
-            </g>
-            <g class="bot-leg-left">
-              <polyline points="41,68 41,77 35,77" stroke="#22201E" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
-            </g>
-            <g class="bot-leg-right">
-              <polyline points="55,68 55,75 60,75" stroke="#22201E" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
-            </g>
-          </svg>
-        </span>
-      </h1>
-
-      <a href="#work" class="hero-cta">work ↓</a>
-    </section>
-  </div>
-
-  <div class="marquee-bar">
-    <div class="marquee-track">
-      <span>★ NOW WITH STATE-OF-THE-ART AI ★ THANKS FOR VISITING ★ WELCOME TO MY HOMEPAGE</span>
-      <span>★ NOW WITH STATE-OF-THE-ART AI ★ THANKS FOR VISITING ★ WELCOME TO MY HOMEPAGE</span>
-    </div>
-    <div class="marquee-track" aria-hidden="true">
-      <span>★ NOW WITH STATE-OF-THE-ART AI ★ THANKS FOR VISITING ★ WELCOME TO MY HOMEPAGE</span>
-      <span>★ NOW WITH STATE-OF-THE-ART AI ★ THANKS FOR VISITING ★ WELCOME TO MY HOMEPAGE</span>
-    </div>
-  </div>
-
-  <div class="container">
-    <section id="work" class="full-bleed-work">
-      <h2 class="section-title">Work</h2>
-
-      <div class="work-list">
-        <article class="work-item">
-          <div class="work-content">
-            <div class="work-header">
-              <h3 class="work-name">BMW</h3>
-              <span class="work-badge">[ Featured Selection ]</span>
-              <button class="play-btn" 
-                      data-type="linkedin" 
-                      data-embed="https://www.linkedin.com/embed/feed/update/urn:li:activity:7496401891086589952?collapsed=1" 
-                      data-url="https://www.linkedin.com/feed/update/urn:li:activity:7496401891086589952/">
-                <svg class="dashed-arrow" viewBox="0 0 28 16" fill="none">
-                  <line x1="26" y1="8" x2="5" y2="8" stroke="currentColor" stroke-width="2" stroke-dasharray="3 2.5" stroke-linecap="round"/>
-                  <polyline points="10,3 4,8 10,13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-                <span>play</span>
-              </button>
-            </div>
-            <p class="work-desc">BMW Dogs · Spec commercial</p>
-            <div class="inline-player-wrap"></div>
-          </div>
-        </article>
-
-        <article class="work-item">
-          <div class="work-content">
-            <div class="work-header">
-              <h3 class="work-name">Bitch New York</h3>
-              <span class="work-badge">[ Winner ]</span>
-              <button class="play-btn" 
-                      data-type="linkedin" 
-                      data-embed="https://www.linkedin.com/embed/feed/update/urn:li:activity:7505823636818305024?collapsed=1" 
-                      data-url="https://www.linkedin.com/feed/update/urn:li:activity:7505823636818305024/">
-                <svg class="dashed-arrow" viewBox="0 0 28 16" fill="none">
-                  <line x1="26" y1="8" x2="5" y2="8" stroke="currentColor" stroke-width="2" stroke-dasharray="3 2.5" stroke-linecap="round"/>
-                  <polyline points="10,3 4,8 10,13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-                <span>play</span>
-              </button>
-            </div>
-            <p class="work-desc">Bitch New York Halloween · Spec commercial</p>
-            <div class="inline-player-wrap"></div>
-          </div>
-        </article>
-
-        <article class="work-item">
-          <div class="work-content">
-            <div class="work-header">
-              <h3 class="work-name">Pollo.ai</h3>
-              <button class="play-btn" 
-                      data-type="youtube" 
-                      data-embed="https://www.youtube.com/embed/VbimBYPV3sM" 
-                      data-url="https://www.youtube.com/watch?v=VbimBYPV3sM">
-                <svg class="dashed-arrow" viewBox="0 0 28 16" fill="none">
-                  <line x1="26" y1="8" x2="5" y2="8" stroke="currentColor" stroke-width="2" stroke-dasharray="3 2.5" stroke-linecap="round"/>
-                  <polyline points="10,3 4,8 10,13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-                <span>play</span>
-              </button>
-            </div>
-            <p class="work-desc">Worst Coworker During A Zombie Apocalypse · Spec commercial</p>
-            <div class="inline-player-wrap"></div>
-          </div>
-        </article>
-
-        <article class="work-item">
-          <div class="work-content">
-            <div class="work-header">
-              <h3 class="work-name">Seasalt.ai</h3>
-              <button class="play-btn" 
-                      data-type="youtube" 
-                      data-embed="https://www.youtube.com/embed/xl7vb_Eu6RE" 
-                      data-url="https://www.youtube.com/watch?v=xl7vb_Eu6RE">
-                <svg class="dashed-arrow" viewBox="0 0 28 16" fill="none">
-                  <line x1="26" y1="8" x2="5" y2="8" stroke="currentColor" stroke-width="2" stroke-dasharray="3 2.5" stroke-linecap="round"/>
-                  <polyline points="10,3 4,8 10,13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-                <span>play</span>
-              </button>
-            </div>
-            <p class="work-desc">You Have No Idea How They Do 24/7 · Spec commercial</p>
-            <div class="inline-player-wrap"></div>
-          </div>
-        </article>
-
-        <article class="work-item">
-          <div class="work-content">
-            <div class="work-header">
-              <h3 class="work-name">Heineken</h3>
-              <button class="play-btn" 
-                      data-type="youtube" 
-                      data-embed="https://www.youtube.com/embed/2YPTZU1si0Q" 
-                      data-url="https://www.youtube.com/watch?v=2YPTZU1si0Q">
-                <svg class="dashed-arrow" viewBox="0 0 28 16" fill="none">
-                  <line x1="26" y1="8" x2="5" y2="8" stroke="currentColor" stroke-width="2" stroke-dasharray="3 2.5" stroke-linecap="round"/>
-                  <polyline points="10,3 4,8 10,13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-                <span>play</span>
-              </button>
-            </div>
-            <p class="work-desc">Don’t Say “Next Time” to Your Dog · Spec commercial</p>
-            <div class="inline-player-wrap"></div>
-          </div>
-        </article>
+  <!-- 1. TOP SYSTEM MENU BAR -->
+  <header class="system-menubar">
+    <div class="menubar-left">
+      <div class="menubar-brand">
+        <svg width="14" height="14" viewBox="0 0 14 14" shape-rendering="crispEdges" aria-hidden="true">
+          <rect x="2" y="1" width="10" height="8" fill="#1E1C1A" />
+          <rect x="3" y="2" width="8" height="6" fill="#F6F2E9" />
+          <rect x="4" y="3" width="6" height="4" fill="#1E1C1A" />
+          <rect x="5" y="4" width="1" height="1" fill="#4CD964" />
+          <rect x="8" y="4" width="1" height="1" fill="#4CD964" />
+          <rect x="1" y="10" width="12" height="3" fill="#1E1C1A" />
+          <rect x="2" y="11" width="10" height="1" fill="#D8D2C5" />
+        </svg>
+        <span>Chia Liang</span>
       </div>
-    </section>
+      <button type="button" class="menubar-btn" id="btn-scanlines">Scanlines</button>
+      <button type="button" class="menubar-btn" id="btn-1bit">1-Bit</button>
+      <button type="button" class="menubar-btn" id="btn-about">About</button>
+    </div>
 
-    <section id="now" class="split-section">
-      <div>
-        <h2 class="section-title">Now</h2>
-        <div class="taped-photo-wrap">
-          <div class="washi-tape"></div>
-          <img src="barkley.jpg" alt="Barkley the Cat 2017 film" class="taped-photo tilt-left" />
-          <div class="photo-caption">the 2017 film</div>
+    <div class="menubar-right">
+      <span class="menubar-res">1024×768</span>
+      <span id="taipei-clock">TPE 11:14</span>
+    </div>
+  </header>
+
+  <!-- 2. DESKTOP STAGE -->
+  <div class="desktop-stage">
+
+    <!-- Left Sidebar: 4 Crisp 1-Bit SVG Desktop Icons -->
+    <nav class="desktop-sidebar" aria-label="Workstation Navigation">
+      <button type="button" class="desktop-icon-btn selected" data-target="portfolio">
+        <svg viewBox="0 0 18 18" shape-rendering="crispEdges" aria-hidden="true">
+          <rect x="2" y="3" width="5" height="2" fill="#1E1C1A" />
+          <rect x="3" y="4" width="3" height="1" fill="#D8D2C5" />
+          <rect x="1" y="5" width="16" height="10" fill="#1E1C1A" />
+          <rect x="2" y="6" width="14" height="8" fill="#F6F2E9" />
+          <rect x="3" y="8" width="1" height="1" fill="#1E1C1A" />
+          <rect x="5" y="8" width="1" height="1" fill="#1E1C1A" />
+          <rect x="7" y="8" width="1" height="1" fill="#1E1C1A" />
+          <rect x="9" y="8" width="1" height="1" fill="#1E1C1A" />
+          <rect x="11" y="8" width="1" height="1" fill="#1E1C1A" />
+          <rect x="13" y="8" width="1" height="1" fill="#1E1C1A" />
+          <rect x="4" y="10" width="1" height="1" fill="#1E1C1A" />
+          <rect x="6" y="10" width="1" height="1" fill="#1E1C1A" />
+          <rect x="8" y="10" width="1" height="1" fill="#1E1C1A" />
+          <rect x="10" y="10" width="1" height="1" fill="#1E1C1A" />
+          <rect x="12" y="10" width="1" height="1" fill="#1E1C1A" />
+        </svg>
+        <span class="desktop-icon-label">Portfolio</span>
+      </button>
+
+      <button type="button" class="desktop-icon-btn" data-target="work">
+        <svg viewBox="0 0 18 18" shape-rendering="crispEdges" aria-hidden="true">
+          <rect x="6" y="2" width="6" height="1" fill="#1E1C1A" />
+          <rect x="4" y="3" width="10" height="1" fill="#1E1C1A" />
+          <rect x="3" y="4" width="12" height="2" fill="#1E1C1A" />
+          <rect x="2" y="6" width="14" height="6" fill="#1E1C1A" />
+          <rect x="3" y="12" width="12" height="2" fill="#1E1C1A" />
+          <rect x="4" y="14" width="12" height="1" fill="#1E1C1A" />
+          <rect x="6" y="15" width="10" height="1" fill="#1E1C1A" />
+          <rect x="8" y="4" width="2" height="2" fill="#F6F2E9" />
+          <rect x="8" y="8" width="2" height="2" fill="#F6F2E9" />
+          <rect x="8" y="12" width="2" height="2" fill="#F6F2E9" />
+          <rect x="4" y="8" width="2" height="2" fill="#F6F2E9" />
+          <rect x="12" y="8" width="2" height="2" fill="#F6F2E9" />
+        </svg>
+        <span class="desktop-icon-label">Work</span>
+      </button>
+
+      <button type="button" class="desktop-icon-btn" data-target="now">
+        <svg viewBox="0 0 18 18" shape-rendering="crispEdges" aria-hidden="true">
+          <rect x="3" y="2" width="8" height="1" fill="#1E1C1A" />
+          <rect x="3" y="3" width="1" height="13" fill="#1E1C1A" />
+          <rect x="3" y="15" width="11" height="1" fill="#1E1C1A" />
+          <rect x="13" y="5" width="1" height="11" fill="#1E1C1A" />
+          <rect x="11" y="2" width="1" height="3" fill="#1E1C1A" />
+          <rect x="12" y="3" width="1" height="2" fill="#1E1C1A" />
+          <rect x="11" y="4" width="3" height="1" fill="#1E1C1A" />
+          <rect x="4" y="3" width="7" height="12" fill="#FFFFFF" />
+          <rect x="11" y="5" width="2" height="10" fill="#FFFFFF" />
+          <rect x="5" y="5" width="5" height="1" fill="#1E1C1A" />
+          <rect x="9" y="8" width="5" height="1" fill="#1E1C1A" />
+          <rect x="8" y="9" width="1" height="5" fill="#1E1C1A" />
+          <rect x="14" y="9" width="1" height="5" fill="#1E1C1A" />
+          <rect x="9" y="14" width="5" height="1" fill="#1E1C1A" />
+          <rect x="9" y="9" width="5" height="5" fill="#F6F2E9" />
+          <rect x="11" y="10" width="1" height="2" fill="#1E1C1A" />
+          <rect x="12" y="11" width="2" height="1" fill="#1E1C1A" />
+        </svg>
+        <span class="desktop-icon-label">Now</span>
+      </button>
+
+      <button type="button" class="desktop-icon-btn" data-target="contact">
+        <svg viewBox="0 0 18 18" shape-rendering="crispEdges" aria-hidden="true">
+          <rect x="1" y="4" width="16" height="11" fill="#1E1C1A" />
+          <rect x="2" y="5" width="14" height="9" fill="#FFFFFF" />
+          <rect x="2" y="5" width="2" height="1" fill="#1E1C1A" />
+          <rect x="14" y="5" width="2" height="1" fill="#1E1C1A" />
+          <rect x="4" y="6" width="2" height="1" fill="#1E1C1A" />
+          <rect x="12" y="6" width="2" height="1" fill="#1E1C1A" />
+          <rect x="6" y="7" width="2" height="1" fill="#1E1C1A" />
+          <rect x="10" y="7" width="2" height="1" fill="#1E1C1A" />
+          <rect x="8" y="8" width="2" height="1" fill="#1E1C1A" />
+          <rect x="3" y="12" width="2" height="1" fill="#1E1C1A" />
+          <rect x="13" y="12" width="2" height="1" fill="#1E1C1A" />
+          <rect x="5" y="11" width="2" height="1" fill="#1E1C1A" />
+          <rect x="11" y="11" width="2" height="1" fill="#1E1C1A" />
+        </svg>
+        <span class="desktop-icon-label">Contact</span>
+      </button>
+    </nav>
+
+    <!-- Main Workstation Window -->
+    <div class="main-window-wrap" id="portfolio">
+      <main class="main-window">
+        <!-- Main Window Title Bar -->
+        <div class="mac-titlebar">
+          <span class="mac-close-box" aria-hidden="true"></span>
+          <div class="mac-stripes" aria-hidden="true"></div>
+          <span class="mac-title-box">CHIA LIANG — PORTFOLIO</span>
+          <div class="mac-stripes" aria-hidden="true"></div>
         </div>
-      </div>
 
-      <div class="now-body">
-        <h3 class="now-title">Barkley the Cat</h3>
-        <p>
-          An AI streaming series, now in production. Based on the Golden Bell-winning Taiwanese IP; the 2017 animated film was Golden Horse-nominated.
+        <!-- 3. HERO SECTION (#portfolio) -->
+        <section class="hero-section">
+          <div class="hero-header-bar">
+            <div class="hero-signature">Chia Liang</div>
+            <button type="button" class="visitor-stamp" id="visitor-stamp" title="Click to increment visitor counter">
+              <span>You are visitor No.</span>
+              <span class="visitor-num" id="visitor-num">004829</span>
+            </button>
+          </div>
+
+          <div class="hero-body-grid">
+            <!-- Left Column -->
+            <div class="hero-copy-col">
+              <h1 class="hero-heading">I WRITE &amp; PRODUCE:</h1>
+              <ul class="hero-list">
+                <li>• STREAMING SERIES</li>
+                <li>• SOCIAL VIDEOS</li>
+                <li>• COMMERCIALS</li>
+                <li>• MUSIC</li>
+              </ul>
+              <div class="hero-focal-line">
+                <span>with</span>
+                <span class="ai-badge-container">
+                  <span class="ai-pixel-badge">STATE-OF-THE-ART AI.</span>
+                  <svg class="ai-sparkles-svg" viewBox="0 0 18 22" shape-rendering="crispEdges" aria-hidden="true">
+                    <!-- Top-right 4-point pixel sparkle -->
+                    <rect x="9" y="1" width="2" height="3" fill="#C9332B" />
+                    <rect x="9" y="8" width="2" height="3" fill="#C9332B" />
+                    <rect x="4" y="5" width="3" height="2" fill="#C9332B" />
+                    <rect x="13" y="5" width="3" height="2" fill="#C9332B" />
+                    <rect x="7" y="4" width="2" height="1" fill="#C9332B" />
+                    <rect x="11" y="4" width="2" height="1" fill="#C9332B" />
+                    <rect x="7" y="7" width="2" height="1" fill="#C9332B" />
+                    <rect x="11" y="7" width="2" height="1" fill="#C9332B" />
+                    <!-- Smaller pixel sparkle below -->
+                    <rect x="12" y="14" width="2" height="6" fill="#C9332B" />
+                    <rect x="10" y="16" width="6" height="2" fill="#C9332B" />
+                  </svg>
+                </span>
+              </div>
+            </div>
+
+            <!-- Right Column: Classic 8-Bit Dancing CRT Computer Robot -->
+            <div class="hero-bot-col" aria-hidden="true">
+              <svg class="crt-robot-svg" viewBox="0 0 36 36" shape-rendering="crispEdges">
+                <!-- Floating 8-Bit Music Notes -->
+                <g class="bot-note-a">
+                  <rect x="3" y="5" width="2" height="1" fill="#1E1C1A" />
+                  <rect x="4" y="6" width="1" height="4" fill="#1E1C1A" />
+                  <rect x="2" y="9" width="3" height="2" fill="#1E1C1A" />
+                </g>
+                <g class="bot-note-b">
+                  <rect x="30" y="6" width="3" height="1" fill="#1E1C1A" />
+                  <rect x="30" y="7" width="1" height="3" fill="#1E1C1A" />
+                  <rect x="32" y="7" width="1" height="3" fill="#1E1C1A" />
+                  <rect x="29" y="10" width="2" height="1" fill="#1E1C1A" />
+                  <rect x="31" y="10" width="2" height="1" fill="#1E1C1A" />
+                </g>
+
+                <!-- Stepping Pixel Feet -->
+                <g class="bot-foot-l">
+                  <rect x="12" y="29" width="3" height="3" fill="#1E1C1A" />
+                  <rect x="11" y="31" width="4" height="2" fill="#1E1C1A" />
+                  <rect x="12" y="31" width="2" height="1" fill="#D8D2C5" />
+                </g>
+                <g class="bot-foot-r">
+                  <rect x="21" y="29" width="3" height="3" fill="#1E1C1A" />
+                  <rect x="21" y="31" width="4" height="2" fill="#1E1C1A" />
+                  <rect x="22" y="31" width="2" height="1" fill="#D8D2C5" />
+                </g>
+
+                <!-- Main Bobbing CRT Body -->
+                <g class="bot-bob">
+                  <!-- V-Shaped Double Antennas with Orange Tips -->
+                  <rect x="11" y="2" width="2" height="2" fill="#E86F2C" />
+                  <rect x="10" y="2" width="1" height="2" fill="#1E1C1A" />
+                  <rect x="11" y="1" width="2" height="1" fill="#1E1C1A" />
+                  <rect x="13" y="2" width="1" height="2" fill="#1E1C1A" />
+                  <rect x="12" y="4" width="2" height="1" fill="#1E1C1A" />
+                  <rect x="13" y="5" width="2" height="1" fill="#1E1C1A" />
+                  <rect x="14" y="6" width="2" height="1" fill="#1E1C1A" />
+
+                  <rect x="23" y="2" width="2" height="2" fill="#E86F2C" />
+                  <rect x="22" y="2" width="1" height="2" fill="#1E1C1A" />
+                  <rect x="23" y="1" width="2" height="1" fill="#1E1C1A" />
+                  <rect x="25" y="2" width="1" height="2" fill="#1E1C1A" />
+                  <rect x="22" y="4" width="2" height="1" fill="#1E1C1A" />
+                  <rect x="21" y="5" width="2" height="1" fill="#1E1C1A" />
+                  <rect x="20" y="6" width="2" height="1" fill="#1E1C1A" />
+
+                  <!-- Warm Beige CRT Monitor Head -->
+                  <rect x="9" y="7" width="18" height="15" fill="#1E1C1A" />
+                  <rect x="10" y="8" width="16" height="13" fill="#E6DEC8" />
+                  <rect x="10" y="8" width="15" height="1" fill="#FAF6EE" />
+                  <rect x="10" y="8" width="1" height="12" fill="#FAF6EE" />
+                  <rect x="25" y="9" width="1" height="12" fill="#B5AA93" />
+                  <rect x="11" y="20" width="15" height="1" fill="#B5AA93" />
+
+                  <!-- Dark Screen & Glowing Green Phosphor Smile -->
+                  <rect x="12" y="10" width="12" height="9" fill="#1E1C1A" />
+                  <rect x="13" y="11" width="10" height="7" fill="#1D2B22" />
+                  <rect x="13" y="11" width="2" height="1" fill="#2A4032" />
+                  <g class="bot-blink">
+                    <rect x="15" y="13" width="1" height="2" fill="#4CD964" />
+                    <rect x="20" y="13" width="1" height="2" fill="#4CD964" />
+                  </g>
+                  <rect x="15" y="16" width="1" height="1" fill="#4CD964" />
+                  <rect x="16" y="17" width="4" height="1" fill="#4CD964" />
+                  <rect x="20" y="16" width="1" height="1" fill="#4CD964" />
+
+                  <!-- Animated Pixel Arms -->
+                  <g class="bot-arm-l">
+                    <rect x="6" y="21" width="3" height="2" fill="#1E1C1A" />
+                    <rect x="5" y="19" width="2" height="3" fill="#1E1C1A" />
+                    <rect x="6" y="20" width="1" height="2" fill="#E6DEC8" />
+                    <rect x="7" y="22" width="2" height="1" fill="#E6DEC8" />
+                  </g>
+                  <g class="bot-arm-r">
+                    <rect x="27" y="21" width="3" height="2" fill="#1E1C1A" />
+                    <rect x="29" y="19" width="2" height="3" fill="#1E1C1A" />
+                    <rect x="29" y="20" width="1" height="2" fill="#E6DEC8" />
+                    <rect x="27" y="22" width="2" height="1" fill="#E6DEC8" />
+                  </g>
+
+                  <!-- Orange-and-Grey Keyboard Base -->
+                  <rect x="8" y="22" width="20" height="7" fill="#1E1C1A" />
+                  <rect x="9" y="23" width="18" height="5" fill="#E6DEC8" />
+                  <rect x="9" y="23" width="18" height="1" fill="#FAF6EE" />
+                  <rect x="9" y="27" width="18" height="1" fill="#B5AA93" />
+                  <rect x="11" y="25" width="2" height="1" fill="#E86F2C" />
+                  <rect x="14" y="25" width="2" height="1" fill="#E86F2C" />
+                  <rect x="17" y="25" width="4" height="1" fill="#7D766C" />
+                  <rect x="22" y="25" width="3" height="1" fill="#7D766C" />
+                </g>
+              </svg>
+              <div class="ready-badge">
+                <span class="green-dot"></span>
+                <span>READY</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4. SEAMLESS MARQUEE STRIP -->
+        <div class="marquee-strip" aria-hidden="true">
+          <div class="marquee-track">
+            <span>AI DIRECTION ★ COMMERCIALS ★ ORIGINAL MUSIC ★ STREAMING SERIES ★ SOCIAL VIDEOS ★ TAIPEI ★ </span>
+            <span>AI DIRECTION ★ COMMERCIALS ★ ORIGINAL MUSIC ★ STREAMING SERIES ★ SOCIAL VIDEOS ★ TAIPEI ★ </span>
+            <span>AI DIRECTION ★ COMMERCIALS ★ ORIGINAL MUSIC ★ STREAMING SERIES ★ SOCIAL VIDEOS ★ TAIPEI ★ </span>
+            <span>AI DIRECTION ★ COMMERCIALS ★ ORIGINAL MUSIC ★ STREAMING SERIES ★ SOCIAL VIDEOS ★ TAIPEI ★ </span>
+          </div>
+        </div>
+
+        <!-- MAIN BODY CONTENT AREA -->
+        <div class="window-body-pad">
+
+          <!-- 5. WORK SUB-WINDOW (#work) -->
+          <div class="subwindow-wrap" id="work">
+            <section class="subwindow">
+              <div class="mac-titlebar">
+                <span class="mac-close-box" aria-hidden="true"></span>
+                <div class="mac-stripes" aria-hidden="true"></div>
+                <span class="mac-title-box">WORK</span>
+                <div class="mac-stripes" aria-hidden="true"></div>
+              </div>
+
+              <div class="work-list" id="work-list">
+                <!-- Populated cleanly via JS -->
+              </div>
+            </section>
+          </div>
+
+          <!-- 6. BOTTOM TWO-COLUMN SUB-WINDOWS (#now & #contact) -->
+          <div class="bottom-grid">
+            <!-- NOW Sub-Window -->
+            <div class="subwindow-wrap bottom-card-wrap" id="now">
+              <section class="subwindow bottom-card">
+                <div class="mac-titlebar">
+                  <span class="mac-close-box" aria-hidden="true"></span>
+                  <div class="mac-stripes" aria-hidden="true"></div>
+                  <span class="mac-title-box">NOW</span>
+                  <div class="mac-stripes" aria-hidden="true"></div>
+                </div>
+
+                <div class="bottom-card-body">
+                  <div class="card-top-content">
+                    <div class="polaroid-header-row">
+                      <label class="polaroid-frame" for="barkley-upload" title="Click to preview a local image">
+                        <div class="polaroid-tape"></div>
+                        <div class="polaroid-photo-wrap">
+                          <!-- Replace with assets/barkley-2017.jpg -->
+                          <img id="barkley-img" alt="Barkley the Cat 2017 Film" />
+                          <svg viewBox="0 0 32 32" shape-rendering="crispEdges" aria-label="Barkley the Cat Pixel Illustration">
+                            <rect width="32" height="32" fill="#EFE7D6" />
+                            <rect x="8" y="6" width="2" height="4" fill="#1E1C1A" />
+                            <rect x="10" y="8" width="2" height="2" fill="#1E1C1A" />
+                            <rect x="22" y="6" width="2" height="4" fill="#1E1C1A" />
+                            <rect x="20" y="8" width="2" height="2" fill="#1E1C1A" />
+                            <rect x="8" y="10" width="16" height="12" fill="#1E1C1A" />
+                            <rect x="7" y="12" width="18" height="8" fill="#1E1C1A" />
+                            <rect x="11" y="14" width="3" height="2" fill="#EFE7D6" />
+                            <rect x="18" y="14" width="3" height="2" fill="#EFE7D6" />
+                            <rect x="15" y="17" width="2" height="1" fill="#C9332B" />
+                            <rect x="10" y="22" width="12" height="6" fill="#1E1C1A" />
+                            <rect x="22" y="24" width="4" height="2" fill="#1E1C1A" />
+                            <rect x="25" y="20" width="2" height="4" fill="#1E1C1A" />
+                          </svg>
+                          <span class="polaroid-hover-hint">Click to<br>upload</span>
+                        </div>
+                        <div class="polaroid-caption">2017 Film</div>
+                        <input type="file" id="barkley-upload" class="hidden-input" accept="image/*" />
+                      </label>
+
+                      <div class="card-title-block">
+                        <h2 class="card-title">Barkley the Cat</h2>
+                        <span class="card-credit">AI Streaming Series</span>
+                      </div>
+                    </div>
+
+                    <p class="card-description">
+                      An AI streaming series currently in production, based on the Golden Bell-winning Taiwanese IP. Contributing to music, visuals, art direction, and writing.
+                    </p>
+                  </div>
+
+                  <div class="hazard-badge" aria-label="Under Construction">
+                    <span class="hazard-badge-label">UNDER CONSTRUCTION</span>
+                  </div>
+                </div>
+              </section>
+            </div>
+
+            <!-- CONTACT Sub-Window -->
+            <div class="subwindow-wrap bottom-card-wrap" id="contact">
+              <section class="subwindow bottom-card">
+                <div class="mac-titlebar">
+                  <span class="mac-close-box" aria-hidden="true"></span>
+                  <div class="mac-stripes" aria-hidden="true"></div>
+                  <span class="mac-title-box">CONTACT</span>
+                  <div class="mac-stripes" aria-hidden="true"></div>
+                </div>
+
+                <div class="bottom-card-body">
+                  <div class="card-top-content">
+                    <div class="polaroid-header-row">
+                      <label class="polaroid-frame tilt-right" for="portrait-upload" title="Click to preview a local portrait">
+                        <div class="polaroid-tape"></div>
+                        <div class="polaroid-photo-wrap">
+                          <!-- Replace with assets/portrait.jpg -->
+                          <img id="portrait-img" alt="Chia Liang Portrait" />
+                          <svg viewBox="0 0 32 32" shape-rendering="crispEdges" aria-label="Chia Liang Pixel Portrait">
+                            <rect width="32" height="32" fill="#E6DEC8" />
+                            <rect x="10" y="4" width="12" height="4" fill="#1E1C1A" />
+                            <rect x="9" y="6" width="14" height="5" fill="#1E1C1A" />
+                            <rect x="10" y="9" width="12" height="10" fill="#F6F2E9" />
+                            <rect x="9" y="11" width="1" height="4" fill="#1E1C1A" />
+                            <rect x="22" y="11" width="1" height="4" fill="#1E1C1A" />
+                            <rect x="11" y="12" width="4" height="3" fill="#1E1C1A" />
+                            <rect x="12" y="13" width="2" height="1" fill="#F6F2E9" />
+                            <rect x="15" y="13" width="2" height="1" fill="#1E1C1A" />
+                            <rect x="17" y="12" width="4" height="3" fill="#1E1C1A" />
+                            <rect x="18" y="13" width="2" height="1" fill="#F6F2E9" />
+                            <rect x="14" y="17" width="4" height="1" fill="#1E1C1A" />
+                            <rect x="13" y="19" width="6" height="2" fill="#D8D2C5" />
+                            <rect x="6" y="21" width="20" height="11" fill="#1E1C1A" />
+                            <rect x="13" y="21" width="6" height="6" fill="#F6F2E9" />
+                            <rect x="15" y="22" width="2" height="4" fill="#C9332B" />
+                          </svg>
+                          <span class="polaroid-hover-hint">Click to<br>upload</span>
+                        </div>
+                        <div class="polaroid-caption">Chia Liang</div>
+                        <input type="file" id="portrait-upload" class="hidden-input" accept="image/*" />
+                      </label>
+
+                      <div class="card-title-block">
+                        <div class="card-role">Writer · Director · Editor</div>
+                        <div class="card-credit">Creative Partner for Pollo.ai &amp; Vidu</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="contact-footer-block">
+                    <div class="status-line">
+                      <span class="green-dot"></span>
+                      <span>IN PRODUCTION · TAIPEI</span>
+                    </div>
+
+                    <div class="contact-btn-row">
+                      <a href="mailto:chia.liang@example.com" class="contact-action-btn" id="btn-mail">Mail</a>
+                      <a href="https://www.linkedin.com/in/chia-wes-liang-92bbb2407/" target="_blank" rel="noopener noreferrer" class="contact-action-btn">LinkedIn</a>
+                    </div>
+                  </div>
+                </div>
+              </section>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Main Window Footer Bar -->
+        <footer class="window-footer">
+          <span>Classic Workstation · 1024×768</span>
+          <span>POWERED BY HTML</span>
+        </footer>
+      </main>
+    </div>
+
+  </div>
+
+  <!-- Classic Centered Mac Alert Modal (About) -->
+  <div class="mac-modal-backdrop" id="about-modal" role="dialog" aria-modal="true" aria-labelledby="about-title">
+    <div class="mac-modal">
+      <div class="mac-titlebar">
+        <span class="mac-close-box" id="about-close-x" style="cursor:pointer;"></span>
+        <div class="mac-stripes"></div>
+        <span class="mac-title-box" id="about-title">ABOUT THIS WORKSTATION</span>
+        <div class="mac-stripes"></div>
+      </div>
+      <div class="mac-modal-body">
+        <p><strong>Chia Liang OS — Portfolio Edition</strong></p>
+        <p style="margin-top: 8px;">
+          Role: AI Director, Writer &amp; Music Producer<br />
+          Location: Taipei, Taiwan<br />
+          Display: 1024 × 768 Classic Workstation
         </p>
-        <p>
-          I do the opening and ending songs, score, visuals, art direction, and co-writing.
-        </p>
-        <div class="construction-badge">
-          <div class="construction-inner">UNDER CONSTRUCTION</div>
-        </div>
       </div>
-    </section>
-
-    <div class="full-bleed-find">
-      <section id="find-me" class="split-section">
-        <div>
-          <h2 class="section-title">find me</h2>
-          <div class="taped-photo-wrap">
-            <div class="washi-tape"></div>
-            <div class="photo-frame-vintage tilt-right">
-              <img src="IMG_3262.jpg" alt="Chia Liang" />
-            </div>
-            <div class="photo-caption">Chia Liang, Taipei</div>
-          </div>
-        </div>
-
-        <div>
-          <p class="find-bio-small">Writer, director, editor. AI visuals and music.</p>
-          <p class="find-partner">Creative Partner — Pollo.ai / Vidu</p>
-          <div class="find-links-row">
-            <a href="https://www.linkedin.com/in/chia-wes-liang-92bbb2407/" target="_blank" rel="noopener" class="find-link-sub">LinkedIn ↗</a>
-            <a href="mailto:wes.liang9@gmail.com" class="find-link-sub">open mail ↗</a>
-          </div>
-        </div>
-      </section>
-
-      <footer>
-        <div class="footer-line">© 2026</div>
-        <div class="retro-bar">
-          <div class="counter-group">
-            <span>You are visitor No.</span>
-            <div class="odometer" id="visitor-counter" title="Click to glitch">
-              <span class="digit">0</span>
-              <span class="digit">0</span>
-              <span class="digit">0</span>
-              <span class="digit">0</span>
-              <span class="digit">0</span>
-              <span class="digit">1</span>
-            </div>
-          </div>
-          <div>Best viewed at 1024 × 768</div>
-          <div class="html-badge">
-            <span>POWERED BY</span>
-            <strong>HTML</strong>
-          </div>
-        </div>
-      </footer>
+      <div class="mac-modal-footer">
+        <button type="button" class="retro-btn" id="about-ok" style="padding: 4px 18px;">OK</button>
+      </div>
     </div>
   </div>
+
+  <!-- Non-Blocking Retro Toast -->
+  <div class="retro-toast" id="retro-toast" role="status" aria-live="polite"></div>
 
   <script>
-    const dashedArrowPlayHTML = `
-      <svg class="dashed-arrow" viewBox="0 0 28 16" fill="none">
-        <line x1="26" y1="8" x2="5" y2="8" stroke="currentColor" stroke-width="2" stroke-dasharray="3 2.5" stroke-linecap="round"/>
-        <polyline points="10,3 4,8 10,13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-      <span>play</span>
-    `;
+    document.addEventListener('DOMContentLoaded', () => {
+      /* ============================================================
+         1. SYSTEM MENU BAR TOGGLES & ABOUT MODAL
+         ============================================================ */
+      const btnScanlines = document.getElementById('btn-scanlines');
+      const btn1Bit = document.getElementById('btn-1bit');
+      const btnAbout = document.getElementById('btn-about');
+      const aboutModal = document.getElementById('about-modal');
+      const aboutOk = document.getElementById('about-ok');
+      const aboutCloseX = document.getElementById('about-close-x');
+      const toastEl = document.getElementById('retro-toast');
+      let toastTimer = null;
 
-    document.querySelectorAll('.play-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const content = btn.closest('.work-content');
-        const playerWrap = content.querySelector('.inline-player-wrap');
-        const isCurrentlyOpen = playerWrap.classList.contains('open');
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2400);
+      }
 
-        document.querySelectorAll('.inline-player-wrap.open').forEach(wrap => {
-          wrap.classList.remove('open');
-          wrap.innerHTML = '';
-        });
-        document.querySelectorAll('.play-btn').forEach(b => {
-          b.innerHTML = dashedArrowPlayHTML;
-        });
+      btnScanlines.addEventListener('click', () => {
+        const active = document.body.classList.toggle('show-scanlines');
+        btnScanlines.classList.toggle('active', active);
+      });
 
-        if (!isCurrentlyOpen) {
-          const type = btn.dataset.type;
-          const embedUrl = btn.dataset.embed;
-          const originalUrl = btn.dataset.url;
+      btn1Bit.addEventListener('click', () => {
+        const active = document.body.classList.toggle('mode-1bit');
+        btn1Bit.classList.toggle('active', active);
+      });
 
-          if (type === 'linkedin') {
-            playerWrap.innerHTML = `
-              <div class="player-ratio linkedin-mode">
-                <iframe src="${embedUrl}" allowfullscreen title="LinkedIn Video Player"></iframe>
-              </div>
-              <div class="player-fallback-bar">
-                <span>若瀏覽器隱私設定阻擋了 LinkedIn 內嵌播放器：</span>
-                <a href="${originalUrl}" target="_blank" rel="noopener">直接前往 LinkedIn 觀看 ↗</a>
-              </div>
-            `;
-          } else {
-            playerWrap.innerHTML = `
-              <div class="player-ratio">
-                <iframe src="${embedUrl}?autoplay=1&rel=0" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen title="YouTube Video Player"></iframe>
-              </div>
-            `;
+      function closeAboutModal() {
+        aboutModal.classList.remove('open');
+        btnAbout.classList.remove('active');
+      }
+
+      btnAbout.addEventListener('click', () => {
+        aboutModal.classList.add('open');
+        btnAbout.classList.add('active');
+      });
+
+      aboutOk.addEventListener('click', closeAboutModal);
+      aboutCloseX.addEventListener('click', closeAboutModal);
+      aboutModal.addEventListener('click', (e) => {
+        if (e.target === aboutModal) closeAboutModal();
+      });
+
+      /* ============================================================
+         2. LIVE TAIPEI CLOCK & SMOOTH SIDEBAR SCROLL
+         ============================================================ */
+      function updateTaipeiClock() {
+        const clockEl = document.getElementById('taipei-clock');
+        if (!clockEl) return;
+        try {
+          const str = new Intl.DateTimeFormat('en-GB', {
+            timeZone: 'Asia/Taipei',
+            hour: '2-digit',
+            minute: '2-digit',
+            hour12: false
+          }).format(new Date());
+          clockEl.textContent = `TPE ${str}`;
+        } catch (e) {
+          clockEl.textContent = 'TPE 11:14';
+        }
+      }
+      updateTaipeiClock();
+      setInterval(updateTaipeiClock, 15000);
+
+      const sidebarBtns = Array.from(document.querySelectorAll('.desktop-icon-btn'));
+      sidebarBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          sidebarBtns.forEach((b) => b.classList.remove('selected'));
+          btn.classList.add('selected');
+          const targetEl = document.getElementById(btn.dataset.target);
+          if (targetEl) {
+            targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
           }
+        });
+      });
 
-          playerWrap.classList.add('open');
-          btn.innerHTML = '<span>✕ close</span>';
+      /* ============================================================
+         3. VISITOR COUNTER STAMP GLITCH & INCREMENT
+         ============================================================ */
+      const visitorStamp = document.getElementById('visitor-stamp');
+      const visitorNum = document.getElementById('visitor-num');
+      let visitorCount = 4829;
+      let isGlitching = false;
+      const glitchChars = ['0', '4', '8', '9', '#', '?', '2'];
+
+      visitorStamp.addEventListener('click', () => {
+        if (isGlitching) return;
+        isGlitching = true;
+        visitorCount += 1;
+        const targetStr = String(visitorCount).padStart(6, '0');
+        visitorStamp.classList.add('glitching');
+
+        let ticks = 0;
+        const interval = setInterval(() => {
+          visitorNum.textContent = targetStr
+            .split('')
+            .map((ch) => (Math.random() > 0.5 ? glitchChars[Math.floor(Math.random() * glitchChars.length)] : ch))
+            .join('');
+          ticks += 1;
+          if (ticks >= 5) {
+            clearInterval(interval);
+            visitorNum.textContent = targetStr;
+            visitorStamp.classList.remove('glitching');
+            isGlitching = false;
+          }
+        }, 50);
+      });
+
+      /* ============================================================
+         4. WORK LIST & INLINE 16:9 PLAYER.EXE
+         ============================================================ */
+      const WORKS = [
+        {
+          client: 'BMW',
+          subtitle: 'Commercial · AI Video',
+          file: 'BMW_COMMERCIAL.MOV',
+          type: 'linkedin',
+          url: 'https://www.linkedin.com/feed/update/urn:li:activity:7496401891086589952/',
+          embed: 'https://www.linkedin.com/embed/feed/update/urn:li:activity:7496401891086589952'
+        },
+        {
+          client: 'Bitch New York',
+          subtitle: 'Social Campaign · AI Video',
+          file: 'BITCH_NEW_YORK.MOV',
+          type: 'linkedin',
+          url: 'https://www.linkedin.com/feed/update/urn:li:activity:7505823636818305024/',
+          embed: 'https://www.linkedin.com/embed/feed/update/urn:li:activity:7505823636818305024'
+        },
+        {
+          client: 'Pollo.ai',
+          subtitle: '"Worst Coworker During A Zombie Apocalypse"',
+          file: 'POLLO_ZOMBIE.MOV',
+          type: 'youtube',
+          url: 'https://www.youtube.com/watch?v=VbimBYPV3sM',
+          embed: 'https://www.youtube.com/embed/VbimBYPV3sM?rel=0'
+        },
+        {
+          client: 'Seasalt.ai',
+          subtitle: '"You Have No Idea How They Do 24/7"',
+          file: 'SEASALT_247.MOV',
+          type: 'youtube',
+          url: 'https://www.youtube.com/watch?v=xl7vb_Eu6RE',
+          embed: 'https://www.youtube.com/embed/xl7vb_Eu6RE?rel=0'
+        },
+        {
+          client: 'Heineken',
+          subtitle: '"Don\'t Say \'Next Time\' to Your Dog"',
+          file: 'HEINEKEN_DOG.MOV',
+          type: 'youtube',
+          url: 'https://www.youtube.com/watch?v=2YPTZU1si0Q',
+          embed: 'https://www.youtube.com/embed/2YPTZU1si0Q?rel=0'
+        }
+      ];
+
+      const workListEl = document.getElementById('work-list');
+      let activeIndex = null;
+      let localVideoObjectUrl = null;
+
+      // Render 5 Work Rows
+      workListEl.innerHTML = WORKS.map((item, idx) => `
+        <article class="work-item" data-idx="${idx}">
+          <div class="work-row" data-idx="${idx}">
+            <div class="work-meta">
+              <span class="work-client">${item.client}</span>
+              <span class="work-subtitle">— ${item.subtitle}</span>
+            </div>
+            <button type="button" class="work-toggle-btn" data-idx="${idx}">&lt;-- play</button>
+          </div>
+          <div class="player-slot" id="player-slot-${idx}"></div>
+        </article>
+      `).join('');
+
+      function closeAllPlayers() {
+        if (localVideoObjectUrl) {
+          URL.revokeObjectURL(localVideoObjectUrl);
+          localVideoObjectUrl = null;
+        }
+        document.querySelectorAll('.work-item').forEach((el) => {
+          const btn = el.querySelector('.work-toggle-btn');
+          const slot = el.querySelector('.player-slot');
+          if (btn) {
+            btn.textContent = '<-- play';
+            btn.classList.remove('playing');
+          }
+          if (slot) {
+            slot.classList.remove('open');
+            slot.innerHTML = '';
+          }
+        });
+        activeIndex = null;
+      }
+
+      function openPlayer(idx) {
+        const track = WORKS[idx];
+        const itemEl = workListEl.querySelector(`.work-item[data-idx="${idx}"]`);
+        if (!track || !itemEl) return;
+
+        closeAllPlayers();
+        activeIndex = idx;
+
+        const btn = itemEl.querySelector('.work-toggle-btn');
+        const slot = itemEl.querySelector('.player-slot');
+        btn.textContent = '[ playing ]';
+        btn.classList.add('playing');
+
+        slot.innerHTML = `
+          <div class="player-exe-frame">
+            <div class="player-exe-bar">
+              <span class="player-exe-title">
+                <svg width="12" height="12" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true">
+                  <rect width="12" height="12" fill="#FFFFFF" />
+                  <rect x="1" y="1" width="10" height="10" fill="#000080" />
+                  <rect x="4" y="3" width="2" height="6" fill="#FFFFFF" />
+                  <rect x="6" y="4" width="2" height="4" fill="#FFFFFF" />
+                  <rect x="8" y="5" width="1" height="2" fill="#FFFFFF" />
+                </svg>
+                <span>PLAYER.EXE — ${track.file}</span>
+              </span>
+              <button type="button" class="player-x-btn js-close" title="Close" aria-label="Close">×</button>
+            </div>
+
+            <div class="player-video-wrap js-video-stage">
+              <iframe
+                src="${track.embed}"
+                title="${track.client} — ${track.subtitle}"
+                allowfullscreen
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share">
+              </iframe>
+            </div>
+
+            <div class="player-controls">
+              <div class="player-btn-group">
+                <button type="button" class="retro-btn js-prev">[ ◄◄ PREV ]</button>
+                <button type="button" class="retro-btn js-close">[ ■ CLOSE ]</button>
+                <button type="button" class="retro-btn js-next">[ ►► NEXT ]</button>
+              </div>
+              <div class="player-btn-group">
+                <a href="${track.url}" target="_blank" rel="noopener noreferrer" class="retro-btn">[ ↗ OPEN EXTERNAL ]</a>
+                <label class="retro-btn" title="Load a local MP4 file into PLAYER.EXE">
+                  [ ↑ LOCAL MP4 ]
+                  <input type="file" accept="video/mp4,video/webm,video/quicktime" class="hidden-input js-local-mp4" />
+                </label>
+              </div>
+            </div>
+          </div>
+        `;
+
+        slot.classList.add('open');
+
+        slot.querySelectorAll('.js-close').forEach((el) => {
+          el.addEventListener('click', closeAllPlayers);
+        });
+
+        slot.querySelector('.js-prev').addEventListener('click', () => {
+          openPlayer((idx - 1 + WORKS.length) % WORKS.length);
+        });
+
+        slot.querySelector('.js-next').addEventListener('click', () => {
+          openPlayer((idx + 1) % WORKS.length);
+        });
+
+        const mp4Input = slot.querySelector('.js-local-mp4');
+        const stage = slot.querySelector('.js-video-stage');
+        mp4Input.addEventListener('change', (e) => {
+          const file = e.target.files && e.target.files[0];
+          if (!file) return;
+          if (localVideoObjectUrl) URL.revokeObjectURL(localVideoObjectUrl);
+          localVideoObjectUrl = URL.createObjectURL(file);
+          stage.innerHTML = `<video src="${localVideoObjectUrl}" controls autoplay playsinline></video>`;
+          showToast(`LOADED: ${file.name}`);
+        });
+      }
+
+      workListEl.addEventListener('click', (e) => {
+        if (e.target.closest('.player-slot')) return;
+        const row = e.target.closest('.work-row');
+        if (!row) return;
+        const idx = parseInt(row.dataset.idx, 10);
+        if (activeIndex === idx) {
+          closeAllPlayers();
+        } else {
+          openPlayer(idx);
         }
       });
-    });
 
-    const odometer = document.getElementById('visitor-counter');
-    const digits = odometer ? Array.from(odometer.querySelectorAll('.digit')) : [];
-    const baseDigits = ['0', '0', '0', '0', '0', '1'];
-    const glitchChars = ['#', '?', '@', '%', '&', '!', '8', '9', 'E', 'X', '0', '1', '*', '¥'];
-    let isGlitching = false;
+      // Expand Pollo.ai (index 2) by default on page load
+      openPlayer(2);
 
-    function triggerCounterGlitch() {
-      if (!odometer || isGlitching) return;
-      isGlitching = true;
-      odometer.classList.add('glitching');
-
-      let frames = 0;
-      const totalFrames = 6 + Math.floor(Math.random() * 5);
-
-      const interval = setInterval(() => {
-        digits.forEach((d, idx) => {
-          if (Math.random() > 0.25) {
-            d.textContent = glitchChars[Math.floor(Math.random() * glitchChars.length)];
-          } else {
-            d.textContent = baseDigits[idx];
-          }
+      /* ============================================================
+         5. POLAROID LOCAL IMAGE PREVIEW UPLOADS & MAIL TOAST
+         ============================================================ */
+      function bindImagePreview(inputId, imgId, label) {
+        const input = document.getElementById(inputId);
+        const img = document.getElementById(imgId);
+        if (!input || !img) return;
+        input.addEventListener('change', (e) => {
+          const file = e.target.files && e.target.files[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = (ev) => {
+            img.src = ev.target.result;
+            img.classList.add('loaded');
+            showToast(`${label} UPDATED`);
+          };
+          reader.readAsDataURL(file);
         });
-        frames++;
-        if (frames >= totalFrames) {
-          clearInterval(interval);
-          digits.forEach((d, idx) => {
-            d.textContent = baseDigits[idx];
-          });
-          odometer.classList.remove('glitching');
-          isGlitching = false;
-        }
-      }, 65);
-    }
+      }
 
-    function scheduleNextGlitch() {
-      const delay = 3500 + Math.random() * 5000;
-      setTimeout(() => {
-        triggerCounterGlitch();
-        scheduleNextGlitch();
-      }, delay);
-    }
+      bindImagePreview('barkley-upload', 'barkley-img', 'BARKLEY PHOTO');
+      bindImagePreview('portrait-upload', 'portrait-img', 'PORTRAIT PHOTO');
 
-    if (odometer) {
-      scheduleNextGlitch();
-      odometer.addEventListener('mouseenter', triggerCounterGlitch);
-      odometer.addEventListener('click', triggerCounterGlitch);
-    }
+      document.getElementById('btn-mail').addEventListener('click', () => {
+        showToast('OPENING MAIL CLIENT...');
+      });
+    });
   </script>
 </body>
 </html>
