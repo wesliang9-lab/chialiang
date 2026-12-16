@@ -675,6 +675,18 @@
       color: var(--ink);
     }
 
+    .work-honor-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent-red);
+      background-color: var(--bg-window);
+      border: 1px solid var(--accent-red);
+      padding: 0 5px;
+      line-height: 1.4;
+      white-space: nowrap;
+    }
+
     .work-subtitle {
       font-size: 13px;
       color: var(--ink-muted);
@@ -1208,7 +1220,7 @@
           <rect x="1" y="10" width="12" height="3" fill="#1E1C1A" />
           <rect x="2" y="11" width="10" height="1" fill="#D8D2C5" />
         </svg>
-        <span>Chia Liang</span>
+        <span>Chia Liang OS</span>
       </div>
       <button type="button" class="menubar-btn" id="btn-scanlines">Scanlines</button>
       <button type="button" class="menubar-btn" id="btn-1bit">1-Bit</button>
@@ -1465,10 +1477,10 @@
         <!-- 4. SEAMLESS MARQUEE STRIP -->
         <div class="marquee-strip" aria-hidden="true">
           <div class="marquee-track">
-            <span>AI DIRECTION ★ COMMERCIALS ★ ORIGINAL MUSIC ★ STREAMING SERIES ★ SOCIAL VIDEOS ★ TAIPEI ★ </span>
-            <span>AI DIRECTION ★ COMMERCIALS ★ ORIGINAL MUSIC ★ STREAMING SERIES ★ SOCIAL VIDEOS ★ TAIPEI ★ </span>
-            <span>AI DIRECTION ★ COMMERCIALS ★ ORIGINAL MUSIC ★ STREAMING SERIES ★ SOCIAL VIDEOS ★ TAIPEI ★ </span>
-            <span>AI DIRECTION ★ COMMERCIALS ★ ORIGINAL MUSIC ★ STREAMING SERIES ★ SOCIAL VIDEOS ★ TAIPEI ★ </span>
+            <span>AI VISUALS · AI MUSIC · CREATIVE DIRECTION · TAIPEI · AVAILABLE FOR SELECT COMMISSIONS · </span>
+            <span>AI VISUALS · AI MUSIC · CREATIVE DIRECTION · TAIPEI · AVAILABLE FOR SELECT COMMISSIONS · </span>
+            <span>AI VISUALS · AI MUSIC · CREATIVE DIRECTION · TAIPEI · AVAILABLE FOR SELECT COMMISSIONS · </span>
+            <span>AI VISUALS · AI MUSIC · CREATIVE DIRECTION · TAIPEI · AVAILABLE FOR SELECT COMMISSIONS · </span>
           </div>
         </div>
 
@@ -1616,7 +1628,7 @@
                     </div>
 
                     <div class="contact-btn-row">
-                      <a href="mailto:chia.liang@example.com" class="contact-action-btn" id="btn-mail">Mail</a>
+                      <a href="mailto:wesliang9@gmail.com" class="contact-action-btn" id="btn-mail">Mail</a>
                       <a href="https://www.linkedin.com/in/chia-wes-liang-92bbb2407/" target="_blank" rel="noopener noreferrer" class="contact-action-btn">LinkedIn</a>
                     </div>
                   </div>
@@ -1781,41 +1793,41 @@
       const WORKS = [
         {
           client: 'BMW',
-          subtitle: 'Commercial · AI Video',
-          file: 'BMW_COMMERCIAL.MOV',
-          type: 'linkedin',
+          badge: '[ Featured Selection ]',
+          title: 'BMW Dogs',
+          subtitle: 'BMW Dogs · Spec commercial',
           url: 'https://www.linkedin.com/feed/update/urn:li:activity:7496401891086589952/',
           embed: 'https://www.linkedin.com/embed/feed/update/urn:li:activity:7496401891086589952'
         },
         {
           client: 'Bitch New York',
-          subtitle: 'Social Campaign · AI Video',
-          file: 'BITCH_NEW_YORK.MOV',
-          type: 'linkedin',
+          badge: '[ Winner ]',
+          title: 'Bitch New York Halloween',
+          subtitle: 'Bitch New York Halloween · Spec commercial',
           url: 'https://www.linkedin.com/feed/update/urn:li:activity:7505823636818305024/',
           embed: 'https://www.linkedin.com/embed/feed/update/urn:li:activity:7505823636818305024'
         },
         {
           client: 'Pollo.ai',
-          subtitle: '"Worst Coworker During A Zombie Apocalypse"',
-          file: 'POLLO_ZOMBIE.MOV',
-          type: 'youtube',
+          badge: '',
+          title: 'Worst Coworker During A Zombie Apocalypse',
+          subtitle: 'Worst Coworker During A Zombie Apocalypse · Spec commercial',
           url: 'https://www.youtube.com/watch?v=VbimBYPV3sM',
           embed: 'https://www.youtube.com/embed/VbimBYPV3sM?rel=0'
         },
         {
           client: 'Seasalt.ai',
-          subtitle: '"You Have No Idea How They Do 24/7"',
-          file: 'SEASALT_247.MOV',
-          type: 'youtube',
+          badge: '',
+          title: 'You Have No Idea How They Do 24/7',
+          subtitle: 'You Have No Idea How They Do 24/7 · Spec commercial',
           url: 'https://www.youtube.com/watch?v=xl7vb_Eu6RE',
           embed: 'https://www.youtube.com/embed/xl7vb_Eu6RE?rel=0'
         },
         {
           client: 'Heineken',
-          subtitle: '"Don\'t Say \'Next Time\' to Your Dog"',
-          file: 'HEINEKEN_DOG.MOV',
-          type: 'youtube',
+          badge: '',
+          title: 'Don’t Say “Next Time” to Your Dog',
+          subtitle: 'Don’t Say “Next Time” to Your Dog · Spec commercial',
           url: 'https://www.youtube.com/watch?v=2YPTZU1si0Q',
           embed: 'https://www.youtube.com/embed/2YPTZU1si0Q?rel=0'
         }
@@ -1824,12 +1836,13 @@
       const workListEl = document.getElementById('work-list');
       let activeIndex = null;
 
-      // Render 5 Work Rows
+      // Render 5 Ultra-Clean Work Rows (No Numbers, No Platform Badges)
       workListEl.innerHTML = WORKS.map((item, idx) => `
         <article class="work-item" data-idx="${idx}">
           <div class="work-row" data-idx="${idx}">
             <div class="work-meta">
               <span class="work-client">${item.client}</span>
+              ${item.badge ? `<span class="work-honor-badge">${item.badge}</span>` : ''}
               <span class="work-subtitle">— ${item.subtitle}</span>
             </div>
             <button type="button" class="work-toggle-btn" data-idx="${idx}">&lt;-- play</button>
@@ -1878,7 +1891,7 @@
                   <rect x="6" y="4" width="2" height="4" fill="#FFFFFF" />
                   <rect x="8" y="5" width="1" height="2" fill="#FFFFFF" />
                 </svg>
-                <span>PLAYER.EXE — ${track.file}</span>
+                <span>PLAYER.EXE — ${track.client}: ${track.title}</span>
               </span>
               <button type="button" class="player-x-btn js-close" title="Close" aria-label="Close">×</button>
             </div>
@@ -1886,7 +1899,7 @@
             <div class="player-video-wrap js-video-stage">
               <iframe
                 src="${track.embed}"
-                title="${track.client} — ${track.subtitle}"
+                title="${track.client} — ${track.title}"
                 allowfullscreen
                 referrerpolicy="strict-origin-when-cross-origin"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share">
@@ -1900,7 +1913,7 @@
                 <button type="button" class="retro-btn js-next">[ ►► NEXT ]</button>
               </div>
               <div class="player-btn-group">
-                <a href="${track.url}" target="_blank" rel="noopener noreferrer" class="retro-btn">${track.type === 'linkedin' ? '[ ↗ OPEN ON LINKEDIN ]' : '[ ↗ OPEN EXTERNAL ]'}</a>
+                <a href="${track.url}" target="_blank" rel="noopener noreferrer" class="retro-btn">[ ↗ OPEN EXTERNAL ]</a>
               </div>
             </div>
           </div>
